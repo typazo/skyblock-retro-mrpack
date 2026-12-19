@@ -1,0 +1,18 @@
+{
+  "defaultSigningMode": "PROMPT",
+  "showNCRButton": true,
+  "verifiedIconEnabled": true,
+  "showServerSafety": true,
+  "hideInsecureMessageIndicators": false,
+  "hideModifiedMessageIndicators": true,
+  "hideSystemMessageIndicators": true,
+  "hideWarningToast": true,
+  "hideSigningRequestMessage": false,
+  "alwaysHideReportButton": false,
+  "skipRealmsWarning": false,
+  "disableTelemetry": true,
+  "removeTelemetryButton": true,
+  "demandOnServer": false,
+  "verifiedIconOffsetX": 0,
+  "verifiedIconOffsetY": 0
+}

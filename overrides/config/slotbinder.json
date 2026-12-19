@@ -1,0 +1,38 @@
+{
+  "pairs": [
+    {
+      "hotbar": 1,
+      "inventory": 28
+    },
+    {
+      "hotbar": 2,
+      "inventory": 29
+    },
+    {
+      "hotbar": 4,
+      "inventory": 31
+    },
+    {
+      "hotbar": 6,
+      "inventory": 33
+    },
+    {
+      "hotbar": 3,
+      "inventory": 30
+    },
+    {
+      "hotbar": 7,
+      "inventory": 34
+    }
+  ],
+  "lockedSlots": [
+    0,
+    35,
+    36,
+    37,
+    38,
+    39,
+    9,
+    10
+  ]
+}

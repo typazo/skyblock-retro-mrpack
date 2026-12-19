@@ -1,0 +1,167 @@
+{
+	"searchDistance": 2,
+	"marqueeSelectionAnim": true,
+	"keybindClosesGui": false,
+	"hudSettingsKeybind": {
+		"class": "org.polyfrost.oneconfig.api.ui.v1.keybind.OneConfigKeybind",
+		"keyCodes": [
+			"key.keyboard.e"
+		],
+		"mods": 2
+	},
+	"uiSoundVolume": 100.0,
+	"enableUIClickSounds": true,
+	"hudShortcutsAltKeybind": {
+		"class": "org.polyfrost.oneconfig.api.ui.v1.keybind.OneConfigKeybind",
+		"keyCodes": [
+			"key.keyboard.slash"
+		],
+		"mods": 2
+	},
+	"hudFirst": false,
+	"oneConfigKeybind": {
+		"class": "org.polyfrost.oneconfig.api.ui.v1.keybind.OneConfigKeybind",
+		"keyCodes": [
+			"key.keyboard.right.shift"
+		]
+	},
+	"hudDuplicateKeybind": {
+		"class": "org.polyfrost.oneconfig.api.ui.v1.keybind.OneConfigKeybind",
+		"keyCodes": [
+			"key.keyboard.d"
+		],
+		"mods": 2
+	},
+	"enableHudEditorSounds": true,
+	"hudResetKeybind": {
+		"class": "org.polyfrost.oneconfig.api.ui.v1.keybind.OneConfigKeybind",
+		"keyCodes": [
+			"key.keyboard.r"
+		],
+		"mods": 2
+	},
+	"instantSearch": true,
+	"enableUIMusicDucking": true,
+	"hudEditorTourSeen": false,
+	"animateSearchResults": false,
+	"hudLockKeybind": {
+		"class": "org.polyfrost.oneconfig.api.ui.v1.keybind.OneConfigKeybind",
+		"keyCodes": [
+			"key.keyboard.l"
+		],
+		"mods": 2
+	},
+	"showKeybindHints": true,
+	"timeBeforeReset": 15.0,
+	"hudToggleAllKeyMode": {
+		"class": "org.polyfrost.oneconfig.api.ui.v1.keybind.KeyPressMode",
+		"value": "Held"
+	},
+	"restoreHudEditor": false,
+	"openingBehavior": -1,
+	"showOptionActionButtons": true,
+	"hudSelectAllKeybind": {
+		"class": "org.polyfrost.oneconfig.api.ui.v1.keybind.OneConfigKeybind",
+		"keyCodes": [
+			"key.keyboard.a"
+		],
+		"mods": 2
+	},
+	"searchKeybind": {
+		"class": "org.polyfrost.oneconfig.api.ui.v1.keybind.OneConfigKeybind",
+		"keyCodes": [
+			"key.keyboard.f"
+		],
+		"mods": 2
+	},
+	"hudDeleteKeybind": {
+		"class": "org.polyfrost.oneconfig.api.ui.v1.keybind.OneConfigKeybind",
+		"keyCodes": [
+			"key.keyboard.delete"
+		]
+	},
+	"hudToggleAllHoldThreshold": 300.0,
+	"hudCutKeybind": {
+		"class": "org.polyfrost.oneconfig.api.ui.v1.keybind.OneConfigKeybind",
+		"keyCodes": [
+			"key.keyboard.x"
+		],
+		"mods": 2
+	},
+	"paletteKeybind": {
+		"class": "org.polyfrost.oneconfig.api.ui.v1.keybind.OneConfigKeybind",
+		"keyCodes": [
+			"key.keyboard.k"
+		],
+		"mods": 2
+	},
+	"hudToggleAllKeybind": {
+		"class": "org.polyfrost.oneconfig.api.ui.v1.keybind.OneConfigKeybind"
+	},
+	"uiAmbienceVolume": 100.0,
+	"hudUndoKeybind": {
+		"class": "org.polyfrost.oneconfig.api.ui.v1.keybind.OneConfigKeybind",
+		"keyCodes": [
+			"key.keyboard.z"
+		],
+		"mods": 2
+	},
+	"hudDragUiOpacity": 60.0,
+	"enableUISliderSounds": true,
+	"profileSwitchToast": true,
+	"hudVisibilityKeybind": {
+		"class": "org.polyfrost.oneconfig.api.ui.v1.keybind.OneConfigKeybind",
+		"keyCodes": [
+			"key.keyboard.h"
+		],
+		"mods": 2
+	},
+	"percentMigrated": true,
+	"enableUIAmbience": true,
+	"marqueeSelectionAnimDuration": 150.0,
+	"rememberLastPage": 1,
+	"hudRedoKeybind": {
+		"class": "org.polyfrost.oneconfig.api.ui.v1.keybind.OneConfigKeybind",
+		"keyCodes": [
+			"key.keyboard.z"
+		],
+		"mods": 3
+	},
+	"pauseGame": false,
+	"hudCopyKeybind": {
+		"class": "org.polyfrost.oneconfig.api.ui.v1.keybind.OneConfigKeybind",
+		"keyCodes": [
+			"key.keyboard.c"
+		],
+		"mods": 2
+	},
+	"minimalMenuKeybind": {
+		"class": "org.polyfrost.oneconfig.api.ui.v1.keybind.OneConfigKeybind",
+		"keyCodes": [
+			"key.keyboard.backslash"
+		]
+	},
+	"showFirstLaunchMessage": false,
+	"enableUIMenuSounds": true,
+	"hudPasteKeybind": {
+		"class": "org.polyfrost.oneconfig.api.ui.v1.keybind.OneConfigKeybind",
+		"keyCodes": [
+			"key.keyboard.v"
+		],
+		"mods": 2
+	},
+	"hudRedoAltKeybind": {
+		"class": "org.polyfrost.oneconfig.api.ui.v1.keybind.OneConfigKeybind",
+		"keyCodes": [
+			"key.keyboard.y"
+		],
+		"mods": 2
+	},
+	"hudShortcutsKeybind": {
+		"class": "org.polyfrost.oneconfig.api.ui.v1.keybind.OneConfigKeybind",
+		"keyCodes": [
+			"key.keyboard.f1"
+		]
+	},
+	"enableUISounds": true
+}

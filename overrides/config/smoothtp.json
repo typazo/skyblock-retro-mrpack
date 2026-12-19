@@ -1,0 +1,6 @@
+{
+  "enabled": true,
+  "durationMs": 120,
+  "minDistance": 1.5,
+  "maxDistance": 70.0
+}

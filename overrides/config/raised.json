@@ -1,0 +1,32 @@
+{
+  "groups": {
+    "Default": {
+      "offset": {
+        "x": 0,
+        "y": 2
+      },
+      "layers": {
+        "minecraft:action_bar": {
+          "position": "BOTTOM"
+        },
+        "minecraft:hotbar": {
+          "position": "BOTTOM"
+        }
+      }
+    },
+    "Chat": {
+      "offset": {
+        "x": 0,
+        "y": 12
+      },
+      "layers": {
+        "minecraft:chat": {
+          "position": "BOTTOM"
+        }
+      }
+    }
+  },
+  "settings": {
+    "selectionIndicator": "AUTO"
+  }
+}
