@@ -1,0 +1,6 @@
+menuBackgroundBlurriness:0
+damageTiltStrength:0.0
+glintSpeed:1.0
+glintStrength:1.0
+darknessEffectScale:0.0
+screenEffectScale:0.0

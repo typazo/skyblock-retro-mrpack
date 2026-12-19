@@ -1,0 +1,127 @@
+name: Update Mods and Release
+
+on:
+  schedule:
+    # Weekly on Mondays at 09:00 UTC
+    - cron: "0 9 * * 1"
+  workflow_dispatch:
+    inputs:
+      force_release:
+        description: "Force rebuild and publish a GitHub Release even if no mod updates are found"
+        required: false
+        type: boolean
+        default: false
+      version_override:
+        description: "Optional explicit release version (e.g. 1.0.1); defaults to <mc>-<YYYY.MM.DD>"
+        required: false
+        type: string
+        default: ""
+      check_mc_versions:
+        description: "Also check newer Minecraft release compatibility across the pack"
+        required: false
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+jobs:
+  update-and-release:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install skyblock-mrpack
+        run: python -m pip install --upgrade pip && pip install -e .
+
+      - name: Check Modrinth for updates
+        id: check
+        env:
+          CHECK_MC: ${{ inputs.check_mc_versions != false }}
+        run: |
+          EXTRA_ARGS=""
+          if [ "$CHECK_MC" = "true" ]; then
+            EXTRA_ARGS="--check-mc-versions"
+          fi
+          skyblock-mrpack check-updates \
+            --config pack.toml \
+            --lock pack.lock.json \
+            --json-out update-report.json \
+            --markdown-out release-notes.md \
+            $EXTRA_ARGS
+
+          python3 - <<'PY' >> "$GITHUB_OUTPUT"
+          import json
+          report = json.load(open("update-report.json", encoding="utf-8"))
+          print(f"has_updates={str(bool(report.get('hasUpdates'))).lower()}")
+          print(f"minecraft={report['pack']['minecraft']}")
+          PY
+
+      - name: Compute release version
+        id: version
+        if: steps.check.outputs.has_updates == 'true' || inputs.force_release == true
+        env:
+          VERSION_OVERRIDE: ${{ inputs.version_override }}
+          MC_VERSION: ${{ steps.check.outputs.minecraft }}
+        run: |
+          if [ -n "$VERSION_OVERRIDE" ]; then
+            VER="$VERSION_OVERRIDE"
+          else
+            DATE_STAMP="$(date -u +%Y.%m.%d)"
+            VER="${MC_VERSION}-${DATE_STAMP}"
+            if git rev-parse "v${VER}" >/dev/null 2>&1; then
+              VER="${VER}.${GITHUB_RUN_NUMBER}"
+            fi
+          fi
+          echo "version=${VER}" >> "$GITHUB_OUTPUT"
+          echo "tag=v${VER}" >> "$GITHUB_OUTPUT"
+          echo "artifact=dist/Retro-SkyBlock-${VER}.mrpack" >> "$GITHUB_OUTPUT"
+
+      - name: Build .mrpack and update lockfile
+        if: steps.check.outputs.has_updates == 'true' || inputs.force_release == true
+        run: |
+          skyblock-mrpack build \
+            --config pack.toml \
+            --lock pack.lock.json \
+            --version "${{ steps.version.outputs.version }}" \
+            --output "${{ steps.version.outputs.artifact }}" \
+            --changelog-out release-notes.md
+
+      - name: Verify built .mrpack archive
+        if: steps.check.outputs.has_updates == 'true' || inputs.force_release == true
+        run: |
+          skyblock-mrpack verify \
+            "${{ steps.version.outputs.artifact }}" \
+            --lock pack.lock.json
+
+      - name: Commit updated lockfile
+        if: steps.check.outputs.has_updates == 'true' || inputs.force_release == true
+        run: |
+          if ! git diff --quiet pack.lock.json; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add pack.lock.json
+            git commit -m "chore(pack): update lockfile for ${{ steps.version.outputs.tag }}"
+            git push
+          else
+            echo "pack.lock.json unchanged; skipping commit."
+          fi
+
+      - name: Publish GitHub Release
+        if: steps.check.outputs.has_updates == 'true' || inputs.force_release == true
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh release create "${{ steps.version.outputs.tag }}" \
+            "${{ steps.version.outputs.artifact }}" \
+            --title "Retro SkyBlock ${{ steps.version.outputs.version }}" \
+            --notes-file release-notes.md

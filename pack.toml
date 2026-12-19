@@ -1,0 +1,166 @@
+[pack]
+name = "Retro SkyBlock 1.21.11"
+version = "1.0.0"
+summary = "Hypixel SkyBlock 1.21.11 Fabric pack recreating a classic 1.8.9 mod folder + retro Programmer Art visuals & client-side old animations."
+output_filename = "Retro-SkyBlock-1.21.11.mrpack"
+
+[game]
+minecraft = "1.21.11"
+loader = "fabric"
+loader_version = "0.20.1"
+# Channels tried in priority order when picking the newest compatible version
+preferred_channels = ["release", "beta", "alpha"]
+# Default Modrinth env sides for mods/resourcepacks unless overridden per entry
+default_client = "required"
+default_server = "unsupported"
+# Automatically resolve and include required Modrinth dependencies
+resolve_dependencies = true
+
+[overrides]
+dir = "overrides"
+# Base entries written to overrides/options.txt `resourcePacks:[...]` before enabled pack resourcepacks
+base_resource_packs = ["vanilla", "programmer_art"]
+
+# ---------------------------------------------------------------------------
+# Core Fabric & Libraries
+# ---------------------------------------------------------------------------
+[[mods]]
+slug = "fabric-api"
+category = "core"
+
+[[mods]]
+slug = "fabric-language-kotlin"
+category = "core"
+
+[[mods]]
+slug = "modmenu"
+category = "core"
+
+[[mods]]
+slug = "yacl"
+category = "core"
+
+[[mods]]
+slug = "cloth-config"
+category = "core"
+
+[[mods]]
+slug = "architectury-api"
+category = "core"
+
+[[mods]]
+slug = "hypixel-mod-api"
+category = "core"
+
+# ---------------------------------------------------------------------------
+# Performance (OptiFine + Patcher replacement)
+# ---------------------------------------------------------------------------
+[[mods]]
+slug = "sodium"
+category = "performance"
+
+[[mods]]
+slug = "sodium-extra"
+category = "performance"
+
+[[mods]]
+slug = "reeses-sodium-options"
+category = "performance"
+
+[[mods]]
+slug = "lithium"
+category = "performance"
+
+[[mods]]
+slug = "ferrite-core"
+category = "performance"
+
+[[mods]]
+slug = "entityculling"
+category = "performance"
+
+[[mods]]
+slug = "immediatelyfast"
+category = "performance"
+
+[[mods]]
+slug = "continuity"
+category = "performance"
+
+[[mods]]
+slug = "zoomify"
+category = "performance"
+
+[[mods]]
+slug = "gamma-utils"
+category = "performance"
+
+# ---------------------------------------------------------------------------
+# Core Hypixel SkyBlock Mods
+# ---------------------------------------------------------------------------
+[[mods]]
+slug = "skyblocker-liap"
+category = "skyblock"
+
+[[mods]]
+slug = "skyhanni"
+category = "skyblock"
+
+[[mods]]
+slug = "firmament"
+category = "skyblock"
+
+[[mods]]
+slug = "rei"
+category = "skyblock"
+
+[[mods]]
+slug = "aaron-mod"
+category = "skyblock"
+
+# ---------------------------------------------------------------------------
+# Visuals & Retro 1.8.9 Animations (client-side only)
+# ---------------------------------------------------------------------------
+[[mods]]
+slug = "dulkirmod-fabric"
+category = "retro-visuals"
+client = "required"
+server = "unsupported"
+
+[[mods]]
+slug = "old-walking-animation-reborn"
+category = "retro-visuals"
+client = "required"
+server = "unsupported"
+
+[[mods]]
+slug = "itemphysic-lite"
+category = "retro-visuals"
+client = "required"
+server = "unsupported"
+
+[[mods]]
+slug = "block-outline-customizer"
+category = "retro-visuals"
+client = "required"
+server = "unsupported"
+
+[[mods]]
+slug = "tooltip-scroll"
+category = "retro-visuals"
+client = "required"
+server = "unsupported"
+
+[[mods]]
+slug = "controlling"
+category = "retro-visuals"
+client = "required"
+server = "unsupported"
+
+# ---------------------------------------------------------------------------
+# Resource Packs
+# ---------------------------------------------------------------------------
+[[resourcepacks]]
+slug = "pacp"
+notes = "Programmer Art Continuation Project"
+enable_in_options = true

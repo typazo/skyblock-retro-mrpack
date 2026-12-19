@@ -1,0 +1,108 @@
+"""Modrinth .mrpack archive builder."""
+
+from __future__ import annotations
+
+import json
+import zipfile
+from pathlib import Path
+from typing import Any
+
+from .config import PackConfig
+from .lockfile import Lockfile
+
+
+def build_options_txt(
+    base_options_text: str | None,
+    base_resource_packs: list[str],
+    enabled_pack_filenames: list[str],
+) -> str:
+    """Merge a resourcePacks:[...] line into Minecraft's options.txt content."""
+    rp_list = list(base_resource_packs)
+    for filename in enabled_pack_filenames:
+        entry = f"file/{filename}"
+        if entry not in rp_list:
+            rp_list.append(entry)
+
+    existing_lines: list[str] = []
+    if base_options_text:
+        for line in base_options_text.splitlines():
+            if not line.startswith("resourcePacks:"):
+                existing_lines.append(line)
+
+    lines: list[str] = []
+    if rp_list:
+        lines.append(f"resourcePacks:{json.dumps(rp_list)}")
+    lines.extend(existing_lines)
+    return "\n".join(lines) + "\n"
+
+
+def build_index_dict(
+    config: PackConfig,
+    lockfile: Lockfile,
+    *,
+    version_override: str | None = None,
+) -> dict[str, Any]:
+    """Construct the modrinth.index.json dictionary for a pack."""
+    return {
+        "formatVersion": 1,
+        "game": "minecraft",
+        "versionId": version_override or config.version,
+        "name": config.name,
+        "summary": config.summary,
+        "files": [f.to_mrpack_entry() for f in lockfile.files],
+        "dependencies": {
+            "minecraft": lockfile.minecraft,
+            config.game.loader_dependency_key: lockfile.loader_version,
+        },
+    }
+
+
+def build_mrpack(
+    config: PackConfig,
+    lockfile: Lockfile,
+    output_path: str | Path,
+    *,
+    version_override: str | None = None,
+    base_dir: str | Path | None = None,
+) -> Path:
+    """Write a valid Modrinth .mrpack zip archive containing modrinth.index.json and overrides/."""
+    out_path = Path(output_path)
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+
+    root = Path(base_dir) if base_dir is not None else (
+        config.source_path.parent if config.source_path is not None else Path.cwd()
+    )
+    overrides_dir = (root / config.overrides.dir).resolve()
+
+    index_dict = build_index_dict(config, lockfile, version_override=version_override)
+
+    enabled_rp_filenames = [
+        f.filename
+        for f in lockfile.files
+        if f.project_type == "resourcepack" and f.enable_in_options
+    ]
+    needs_options_txt = bool(config.overrides.base_resource_packs or enabled_rp_filenames)
+
+    override_files: dict[str, bytes] = {}
+    if overrides_dir.is_dir():
+        for file_path in sorted(overrides_dir.rglob("*")):
+            if file_path.is_file():
+                rel = file_path.relative_to(overrides_dir).as_posix()
+                override_files[f"overrides/{rel}"] = file_path.read_bytes()
+
+    if needs_options_txt:
+        existing_bytes = override_files.get("overrides/options.txt")
+        existing_text = existing_bytes.decode("utf-8") if existing_bytes is not None else None
+        merged = build_options_txt(
+            existing_text,
+            config.overrides.base_resource_packs,
+            enabled_rp_filenames,
+        )
+        override_files["overrides/options.txt"] = merged.encode("utf-8")
+
+    with zipfile.ZipFile(out_path, "w", compression=zipfile.ZIP_DEFLATED) as zf:
+        zf.writestr("modrinth.index.json", json.dumps(index_dict, indent=2) + "\n")
+        for arcname in sorted(override_files):
+            zf.writestr(arcname, override_files[arcname])
+
+    return out_path
