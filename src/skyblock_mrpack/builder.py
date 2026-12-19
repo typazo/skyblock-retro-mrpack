@@ -16,24 +16,50 @@ def build_options_txt(
     base_resource_packs: list[str],
     enabled_pack_filenames: list[str],
 ) -> str:
-    """Merge a resourcePacks:[...] line into Minecraft's options.txt content."""
-    rp_list = list(base_resource_packs)
+    """Merge missing resourcePacks entries into Minecraft's options.txt without wiping existing ones."""
+    desired_entries: list[str] = list(base_resource_packs)
     for filename in enabled_pack_filenames:
         entry = f"file/{filename}"
-        if entry not in rp_list:
-            rp_list.append(entry)
+        if entry not in desired_entries:
+            desired_entries.append(entry)
 
-    existing_lines: list[str] = []
-    if base_options_text:
-        for line in base_options_text.splitlines():
-            if not line.startswith("resourcePacks:"):
-                existing_lines.append(line)
+    if base_options_text is None:
+        if not desired_entries:
+            return ""
+        return f"resourcePacks:{json.dumps(desired_entries)}\n"
 
-    lines: list[str] = []
-    if rp_list:
-        lines.append(f"resourcePacks:{json.dumps(rp_list)}")
-    lines.extend(existing_lines)
-    return "\n".join(lines) + "\n"
+    lines = base_options_text.splitlines()
+    for idx, line in enumerate(lines):
+        if line.startswith("resourcePacks:"):
+            raw_value = line[len("resourcePacks:") :].strip()
+            try:
+                existing = json.loads(raw_value)
+                if not isinstance(existing, list):
+                    existing = []
+            except json.JSONDecodeError:
+                existing = []
+
+            merged = list(existing)
+            changed = False
+            for entry in desired_entries:
+                if entry not in merged:
+                    merged.append(entry)
+                    changed = True
+
+            if not changed:
+                return base_options_text
+
+            lines[idx] = f"resourcePacks:{json.dumps(merged)}"
+            return "\n".join(lines) + "\n"
+
+    if not desired_entries:
+        return (
+            base_options_text
+            if base_options_text.endswith("\n")
+            else base_options_text + "\n"
+        )
+
+    return "\n".join([f"resourcePacks:{json.dumps(desired_entries)}", *lines]) + "\n"
 
 
 def build_index_dict(

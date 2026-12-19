@@ -1,231 +1,24 @@
 {
   "lockfileVersion": 1,
-  "minecraft": "1.21.11",
+  "minecraft": "26.3",
   "loader": "fabric",
   "loaderVersion": "0.20.1",
   "files": [
-    {
-      "slug": "aaron-mod",
-      "projectId": "axe0DxiW",
-      "title": "Aaron\u2019s Mod",
-      "projectType": "mod",
-      "versionId": "O5DLThwp",
-      "versionNumber": "3.0.0-beta.3+1.21.11",
-      "versionType": "beta",
-      "path": "mods/aaron-mod-3.0.0-beta.3+1.21.11.jar",
-      "filename": "aaron-mod-3.0.0-beta.3+1.21.11.jar",
-      "url": "https://cdn.modrinth.com/data/axe0DxiW/versions/O5DLThwp/aaron-mod-3.0.0-beta.3%2B1.21.11.jar",
-      "fileSize": 2844823,
-      "hashes": {
-        "sha1": "c5582018bf5ce384d1d5a8219b4c990d04ba2ef1",
-        "sha512": "80165882a561c916fa556e285f968b183a8574e71fe116947c83b2ec3513deaa6f1b5bed55af83b451d9fb541ddcb24aa5df7915a4f9099d2077bb2ec72d7862"
-      },
-      "env": {
-        "client": "required",
-        "server": "unsupported"
-      },
-      "isDependency": false,
-      "enableInOptions": false
-    },
-    {
-      "slug": "architectury-api",
-      "projectId": "lhGA9TYQ",
-      "title": "Architectury API",
-      "projectType": "mod",
-      "versionId": "uNdfrcQ8",
-      "versionNumber": "19.0.1+fabric",
-      "versionType": "release",
-      "path": "mods/architectury-19.0.1-fabric.jar",
-      "filename": "architectury-19.0.1-fabric.jar",
-      "url": "https://cdn.modrinth.com/data/lhGA9TYQ/versions/uNdfrcQ8/architectury-19.0.1-fabric.jar",
-      "fileSize": 568474,
-      "hashes": {
-        "sha1": "2d40563f7e36f7a03f094031aeaacb175117928e",
-        "sha512": "7ca532844a0ed3d35e8515e13d1e84f8eadfceaae93281b79ad6b4dac253f4634e3dfcc7592f9543871dec117e1a3092c196ba5eae33735162de223be19dc4ad"
-      },
-      "env": {
-        "client": "required",
-        "server": "unsupported"
-      },
-      "isDependency": false,
-      "enableInOptions": false
-    },
-    {
-      "slug": "block-outline-customizer",
-      "projectId": "izMzA6Lo",
-      "title": "Block Outline Customizer",
-      "projectType": "mod",
-      "versionId": "2mWTVQl3",
-      "versionNumber": "1.4.0",
-      "versionType": "release",
-      "path": "mods/boc-1.21.11-fabric-1.4.0.jar",
-      "filename": "boc-1.21.11-fabric-1.4.0.jar",
-      "url": "https://cdn.modrinth.com/data/izMzA6Lo/versions/2mWTVQl3/boc-1.21.11-fabric-1.4.0.jar",
-      "fileSize": 66205,
-      "hashes": {
-        "sha1": "672fb30dace2b3e9d77385b18f2928738f77763d",
-        "sha512": "e9bd608bfcfd521cb829bfc4b7e044b1ac62cc36d2a5cb6eda620c494fbe6039a6c48e08b0f3893403b0ed132e6cc816cb913b7fc47dacb052a34c68d05dcfa5"
-      },
-      "env": {
-        "client": "required",
-        "server": "unsupported"
-      },
-      "isDependency": false,
-      "enableInOptions": false
-    },
-    {
-      "slug": "cloth-config",
-      "projectId": "9s6osm5g",
-      "title": "Cloth Config API",
-      "projectType": "mod",
-      "versionId": "xuX40TN5",
-      "versionNumber": "21.11.153+fabric",
-      "versionType": "release",
-      "path": "mods/cloth-config-21.11.153-fabric.jar",
-      "filename": "cloth-config-21.11.153-fabric.jar",
-      "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/xuX40TN5/cloth-config-21.11.153-fabric.jar",
-      "fileSize": 1148427,
-      "hashes": {
-        "sha1": "4c224606a963bce223db5b27edb4959ecf40d4ee",
-        "sha512": "8f455489d4b71069e998568cf4e1450116f4360a4eb481cd89117f629c6883164886cf63ca08ac4fc929dd13d1112152755a6216d4a1498ee6406ef102093e51"
-      },
-      "env": {
-        "client": "required",
-        "server": "unsupported"
-      },
-      "isDependency": false,
-      "enableInOptions": false
-    },
-    {
-      "slug": "continuity",
-      "projectId": "1IjD5062",
-      "title": "Continuity",
-      "projectType": "mod",
-      "versionId": "mX1iknM1",
-      "versionNumber": "3.0.1-beta.1+1.21.11",
-      "versionType": "beta",
-      "path": "mods/continuity-3.0.1-beta.1+1.21.11.jar",
-      "filename": "continuity-3.0.1-beta.1+1.21.11.jar",
-      "url": "https://cdn.modrinth.com/data/1IjD5062/versions/mX1iknM1/continuity-3.0.1-beta.1%2B1.21.11.jar",
-      "fileSize": 997125,
-      "hashes": {
-        "sha1": "51d34c3f2035db0c7fca321b2d94f01b5167707c",
-        "sha512": "b092e95668bf5e32d531842d920e99f865213eaf3e7c26759b51e5a95ef2702c2c0485bba6d8adf4543e8d71680d5a05fad68e94159e8e507033b516b736eb60"
-      },
-      "env": {
-        "client": "required",
-        "server": "unsupported"
-      },
-      "isDependency": false,
-      "enableInOptions": false
-    },
-    {
-      "slug": "controlling",
-      "projectId": "xv94TkTM",
-      "title": "Controlling",
-      "projectType": "mod",
-      "versionId": "A6W4m3vi",
-      "versionNumber": "29.0.1",
-      "versionType": "release",
-      "path": "mods/Controlling-fabric-1.21.11-29.0.1.jar",
-      "filename": "Controlling-fabric-1.21.11-29.0.1.jar",
-      "url": "https://cdn.modrinth.com/data/xv94TkTM/versions/A6W4m3vi/Controlling-fabric-1.21.11-29.0.1.jar",
-      "fileSize": 83259,
-      "hashes": {
-        "sha1": "afbbbb9248d9afe6224886c62ee1b35732f056f3",
-        "sha512": "fae3f7be237b901783b873ecc3167e04fdc24819f16539610565993b7916691058b8d6e1aba4c13c0c75503bbd07a8ec4d2d6ce2bf5f94433fdee58933b049d9"
-      },
-      "env": {
-        "client": "required",
-        "server": "unsupported"
-      },
-      "isDependency": false,
-      "enableInOptions": false
-    },
-    {
-      "slug": "creativecore",
-      "projectId": "OsZiaDHq",
-      "title": "CreativeCore",
-      "projectType": "mod",
-      "versionId": "jyLHWJlj",
-      "versionNumber": "2.14.11",
-      "versionType": "release",
-      "path": "mods/CreativeCore_FABRIC_v2.14.11_mc1.21.11.jar",
-      "filename": "CreativeCore_FABRIC_v2.14.11_mc1.21.11.jar",
-      "url": "https://cdn.modrinth.com/data/OsZiaDHq/versions/jyLHWJlj/CreativeCore_FABRIC_v2.14.11_mc1.21.11.jar",
-      "fileSize": 1392373,
-      "hashes": {
-        "sha1": "45720c9f59c67bcceddf062d21aec743a94856c4",
-        "sha512": "f30d3ca11a53a74043010c9c8c2a470de708030c12d325a00b317d72357dc2c250eb0de6ca78bf7f5ba0257a13b61f4a79580b3b92a13ae1b6a8441c5adb76a5"
-      },
-      "env": {
-        "client": "required",
-        "server": "unsupported"
-      },
-      "isDependency": true,
-      "enableInOptions": false
-    },
-    {
-      "slug": "dulkirmod-fabric",
-      "projectId": "X5AVmtaX",
-      "title": "DulkirMod-Fabric",
-      "projectType": "mod",
-      "versionId": "UdBkNiXI",
-      "versionNumber": "1.1.4-rc1",
-      "versionType": "beta",
-      "path": "mods/DulkirMod-Fabric-1.1.4-rc1.jar",
-      "filename": "DulkirMod-Fabric-1.1.4-rc1.jar",
-      "url": "https://cdn.modrinth.com/data/X5AVmtaX/versions/UdBkNiXI/DulkirMod-Fabric-1.1.4-rc1.jar",
-      "fileSize": 1483844,
-      "hashes": {
-        "sha1": "ca92a50de85f75cf1ea39be9e163c54cafb1c41a",
-        "sha512": "9d03a0c4ef45b96ea7199dce44e228ab2b331b8f75ab5dcce6971ad5b062b9c3e71a11473e6bd95349d064f8cac5aa65db283a4ed9e1964ca765322c00f61dd4"
-      },
-      "env": {
-        "client": "required",
-        "server": "unsupported"
-      },
-      "isDependency": false,
-      "enableInOptions": false
-    },
-    {
-      "slug": "entityculling",
-      "projectId": "NNAgCjsB",
-      "title": "Entity Culling",
-      "projectType": "mod",
-      "versionId": "bTu42fvx",
-      "versionNumber": "1.12.2",
-      "versionType": "release",
-      "path": "mods/entityculling-fabric-1.12.2-mc1.21.11.jar",
-      "filename": "entityculling-fabric-1.12.2-mc1.21.11.jar",
-      "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/bTu42fvx/entityculling-fabric-1.12.2-mc1.21.11.jar",
-      "fileSize": 1543912,
-      "hashes": {
-        "sha1": "6e3ea8f9c8bc14ac91328314f4b270b6cf6927ab",
-        "sha512": "049c01bf688fe2ddf1baba2223943b3437dea8e706982417bc4ede2547c664222a62b2842706c6789bb9853cf015544395beedd588fcd9608bf5091d8f927e9c"
-      },
-      "env": {
-        "client": "required",
-        "server": "unsupported"
-      },
-      "isDependency": false,
-      "enableInOptions": false
-    },
     {
       "slug": "fabric-api",
       "projectId": "P7dR8mSH",
       "title": "Fabric API",
       "projectType": "mod",
-      "versionId": "aBAd8A8F",
-      "versionNumber": "0.141.7+1.21.11",
+      "versionId": "MkVuWdxf",
+      "versionNumber": "0.168.0+26.3",
       "versionType": "release",
-      "path": "mods/fabric-api-0.141.7+1.21.11.jar",
-      "filename": "fabric-api-0.141.7+1.21.11.jar",
-      "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/aBAd8A8F/fabric-api-0.141.7%2B1.21.11.jar",
-      "fileSize": 2426111,
+      "path": "mods/fabric-api-0.168.0+26.3.jar",
+      "filename": "fabric-api-0.168.0+26.3.jar",
+      "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/MkVuWdxf/fabric-api-0.168.0%2B26.3.jar",
+      "fileSize": 1875408,
       "hashes": {
-        "sha1": "e5805026aba354802b6117cc69ec483650909a73",
-        "sha512": "23758d496268e905b228311dd61fe1c5409323f5ae703d618bce47f50553d1bd882aec218a831079ebf98702646a5f1e12a2c50746a6a1e04c0ddccd8f267487"
+        "sha1": "fcbba93cdddf717dcd35238370f1798ebb7dae46",
+        "sha512": "5637dc2caeb6b1c397340f8066b4ec3db442ba1b1a4801a10a8f76e9466b2fd7bae0da856fd7cc38d1f32d0b40d530e3e5b18395e4eb26f9f54c86089e771e21"
       },
       "env": {
         "client": "required",
@@ -258,365 +51,20 @@
       "enableInOptions": false
     },
     {
-      "slug": "ferrite-core",
-      "projectId": "uXXizFIs",
-      "title": "FerriteCore",
-      "projectType": "mod",
-      "versionId": "Ii0gP3D8",
-      "versionNumber": "8.2.0-fabric",
-      "versionType": "release",
-      "path": "mods/ferritecore-8.2.0-fabric.jar",
-      "filename": "ferritecore-8.2.0-fabric.jar",
-      "url": "https://cdn.modrinth.com/data/uXXizFIs/versions/Ii0gP3D8/ferritecore-8.2.0-fabric.jar",
-      "fileSize": 80138,
-      "hashes": {
-        "sha1": "c2e2f5e008f5bc9f401dfad8ca94909917006b65",
-        "sha512": "3210926a82eb32efd9bcebabe2f6c053daf5c4337eebc6d5bacba96d283510afbde646e7e195751de795ec70a2ea44fef77cb54bf22c8e57bb832d6217418869"
-      },
-      "env": {
-        "client": "required",
-        "server": "unsupported"
-      },
-      "isDependency": false,
-      "enableInOptions": false
-    },
-    {
-      "slug": "firmament",
-      "projectId": "IJNUBZ2a",
-      "title": "Firmament for Hypixel SkyBlock",
-      "projectType": "mod",
-      "versionId": "UStVdgbF",
-      "versionNumber": "44.2.0+mc1.21.11",
-      "versionType": "release",
-      "path": "mods/Firmament-44.2.0+mc1.21.11.jar",
-      "filename": "Firmament-44.2.0+mc1.21.11.jar",
-      "url": "https://cdn.modrinth.com/data/IJNUBZ2a/versions/UStVdgbF/Firmament-44.2.0%2Bmc1.21.11.jar",
-      "fileSize": 5680123,
-      "hashes": {
-        "sha1": "55647624c4225670849bb69b4bc062d6315b6da9",
-        "sha512": "9ea55c7b80095ebf4ca0472b616f5bf368cf7a206f454fab3e21268761de9e3a6df6b2c4403b34bce2f7255d53d04680e82c0406c2199a857eaa80bbd8d05428"
-      },
-      "env": {
-        "client": "required",
-        "server": "unsupported"
-      },
-      "isDependency": false,
-      "enableInOptions": false
-    },
-    {
-      "slug": "gamma-utils",
-      "projectId": "wdLuzzEP",
-      "title": "Gamma Utils (Fullbright)",
-      "projectType": "mod",
-      "versionId": "aVJkWMQl",
-      "versionNumber": "2.5.10",
-      "versionType": "release",
-      "path": "mods/Gamma-Utils-2.5.10+mc1.21.11.jar",
-      "filename": "Gamma-Utils-2.5.10+mc1.21.11.jar",
-      "url": "https://cdn.modrinth.com/data/wdLuzzEP/versions/aVJkWMQl/Gamma-Utils-2.5.10%2Bmc1.21.11.jar",
-      "fileSize": 102032,
-      "hashes": {
-        "sha1": "3f06271ea2c87634c23a37c97608b38fb78e015d",
-        "sha512": "476bb6ae151ff7136ceea239f2613ba17fff48017f8e58aa2a6ab8920d70733fcbd462560c8cfb3a6e71a752315c5581af8274f09ad79ddc5f964d153609721e"
-      },
-      "env": {
-        "client": "required",
-        "server": "unsupported"
-      },
-      "isDependency": false,
-      "enableInOptions": false
-    },
-    {
-      "slug": "hypixel-mod-api",
-      "projectId": "1A2mKfBx",
-      "title": "Hypixel Mod API",
-      "projectType": "mod",
-      "versionId": "IkrpaHUp",
-      "versionNumber": "1.0.1+build.1+mc1.21",
-      "versionType": "release",
-      "path": "mods/HypixelModAPI-1.0.1+build.1+mc1.21.jar",
-      "filename": "HypixelModAPI-1.0.1+build.1+mc1.21.jar",
-      "url": "https://cdn.modrinth.com/data/1A2mKfBx/versions/IkrpaHUp/HypixelModAPI-1.0.1%2Bbuild.1%2Bmc1.21.jar",
-      "fileSize": 92963,
-      "hashes": {
-        "sha1": "a0c9329a6fe6741bb637e32bef57aa7defc82ccd",
-        "sha512": "805d83cb72e4e07f7fa8f0dfd59f90f2018a29cf654d90daa8ba9425c9fe067d47ecc7d6283d8055419ab28b077c28e9daffbd973942a811f70ee565a752be96"
-      },
-      "env": {
-        "client": "required",
-        "server": "unsupported"
-      },
-      "isDependency": false,
-      "enableInOptions": false
-    },
-    {
-      "slug": "immediatelyfast",
-      "projectId": "5ZwdcRci",
-      "title": "ImmediatelyFast",
-      "projectType": "mod",
-      "versionId": "4EwhsTu7",
-      "versionNumber": "1.14.3+1.21.11-fabric",
-      "versionType": "release",
-      "path": "mods/ImmediatelyFast-Fabric-1.14.3+1.21.11.jar",
-      "filename": "ImmediatelyFast-Fabric-1.14.3+1.21.11.jar",
-      "url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/4EwhsTu7/ImmediatelyFast-Fabric-1.14.3%2B1.21.11.jar",
-      "fileSize": 302709,
-      "hashes": {
-        "sha1": "43e451464f979bdf9ff4ac288b358a2f91b79ed8",
-        "sha512": "2564cb28259352c3aa5759aceca62667de08a7860a40910dad40a043af851a074b2d75cef50b9fa6f1971febb3a5ecebe4067cbd4b60e63ef711b85f4bc21407"
-      },
-      "env": {
-        "client": "required",
-        "server": "unsupported"
-      },
-      "isDependency": false,
-      "enableInOptions": false
-    },
-    {
-      "slug": "itemphysic-lite",
-      "projectId": "OuyCgP8t",
-      "title": "ItemPhysic Lite",
-      "projectType": "mod",
-      "versionId": "1hUpcULe",
-      "versionNumber": "1.6.11",
-      "versionType": "release",
-      "path": "mods/ItemPhysicLite_FABRIC_v1.6.11_mc1.21.11.jar",
-      "filename": "ItemPhysicLite_FABRIC_v1.6.11_mc1.21.11.jar",
-      "url": "https://cdn.modrinth.com/data/OuyCgP8t/versions/1hUpcULe/ItemPhysicLite_FABRIC_v1.6.11_mc1.21.11.jar",
-      "fileSize": 26771,
-      "hashes": {
-        "sha1": "ab7973e1e45d09ec4e4109a32e6aaec3179c6204",
-        "sha512": "8e8b92987a447e5ad9ecf85a51279f864127397aec79bb72fabccda15734d679978d04b3f1ff5f5b7baef9b6b688fbda15e6486af6dfc1574cf0a6325efe7fac"
-      },
-      "env": {
-        "client": "required",
-        "server": "unsupported"
-      },
-      "isDependency": false,
-      "enableInOptions": false
-    },
-    {
-      "slug": "lithium",
-      "projectId": "gvQqBUqZ",
-      "title": "Lithium",
-      "projectType": "mod",
-      "versionId": "Ow7wA0kG",
-      "versionNumber": "mc1.21.11-0.21.4-fabric",
-      "versionType": "release",
-      "path": "mods/lithium-fabric-0.21.4+mc1.21.11.jar",
-      "filename": "lithium-fabric-0.21.4+mc1.21.11.jar",
-      "url": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/Ow7wA0kG/lithium-fabric-0.21.4%2Bmc1.21.11.jar",
-      "fileSize": 900462,
-      "hashes": {
-        "sha1": "203bdcb26e97b3217b045e1182651a7d7b6462ec",
-        "sha512": "f14a5c3d2fad786347ca25083f902139694f618b7c103947f2fd067a7c5ee88a63e1ef8926f7d693ea79ed7d00f57317bae77ef9c2d630bf5ed01ac97a752b94"
-      },
-      "env": {
-        "client": "required",
-        "server": "unsupported"
-      },
-      "isDependency": false,
-      "enableInOptions": false
-    },
-    {
       "slug": "modmenu",
       "projectId": "mOgUt4GM",
       "title": "Mod Menu",
       "projectType": "mod",
-      "versionId": "cLkYaVuL",
-      "versionNumber": "17.0.1",
+      "versionId": "Gu63yAGP",
+      "versionNumber": "21.0.2",
       "versionType": "release",
-      "path": "mods/modmenu-17.0.1.jar",
-      "filename": "modmenu-17.0.1.jar",
-      "url": "https://cdn.modrinth.com/data/mOgUt4GM/versions/cLkYaVuL/modmenu-17.0.1.jar",
-      "fileSize": 960882,
+      "path": "mods/modmenu-21.0.2.jar",
+      "filename": "modmenu-21.0.2.jar",
+      "url": "https://cdn.modrinth.com/data/mOgUt4GM/versions/Gu63yAGP/modmenu-21.0.2.jar",
+      "fileSize": 864098,
       "hashes": {
-        "sha1": "d5612d70bda58e0179b177ca9990e57471e67d19",
-        "sha512": "cb68cc39c8da66d05a1d2054a0e7b62144881e0cdb5fd681bc4f337b1313fafac394246f4e0aa0c4b6343db9e9750250a00c1bb72689b762da685ce1ccfee51f"
-      },
-      "env": {
-        "client": "required",
-        "server": "unsupported"
-      },
-      "isDependency": false,
-      "enableInOptions": false
-    },
-    {
-      "slug": "old-walking-animation-reborn",
-      "projectId": "iIptNm6f",
-      "title": "Old Walking Animation Reborn",
-      "projectType": "mod",
-      "versionId": "IDZUgoim",
-      "versionNumber": "1.1.0",
-      "versionType": "release",
-      "path": "mods/oldwalkinganimation-1.1.0.jar",
-      "filename": "oldwalkinganimation-1.1.0.jar",
-      "url": "https://cdn.modrinth.com/data/iIptNm6f/versions/IDZUgoim/oldwalkinganimation-1.1.0.jar",
-      "fileSize": 94215,
-      "hashes": {
-        "sha1": "f2a549fc1b617755a06fd3d8a4174a9c380f2b6b",
-        "sha512": "3d1d5e1742490a2b033b297580e77ab1409634fdb95bd902a66ff172fc76c5761c447216f65d1c3d979d1b4bb28b6a65652fb3720a698e293ca9c29abdc8cfa5"
-      },
-      "env": {
-        "client": "required",
-        "server": "unsupported"
-      },
-      "isDependency": false,
-      "enableInOptions": false
-    },
-    {
-      "slug": "reeses-sodium-options",
-      "projectId": "Bh37bMuy",
-      "title": "Reese's Sodium Options",
-      "projectType": "mod",
-      "versionId": "ffpCc8nY",
-      "versionNumber": "mc1.21.11-2.2.4+fabric",
-      "versionType": "release",
-      "path": "mods/reeses-sodium-options-fabric-2.2.4+mc1.21.11.jar",
-      "filename": "reeses-sodium-options-fabric-2.2.4+mc1.21.11.jar",
-      "url": "https://cdn.modrinth.com/data/Bh37bMuy/versions/ffpCc8nY/reeses-sodium-options-fabric-2.2.4%2Bmc1.21.11.jar",
-      "fileSize": 258250,
-      "hashes": {
-        "sha1": "295623b7f0bd9ffb365e2364d7229b6ed1e2bedc",
-        "sha512": "224e324effcaa03a38582b05c09cbd79a5922e916888b45849d966a6a7f30a7be18a8cc2ea09f44e79e6ea1a8d143a28c3cbfafdb398025b48ab1a1a7d71fd49"
-      },
-      "env": {
-        "client": "required",
-        "server": "unsupported"
-      },
-      "isDependency": false,
-      "enableInOptions": false
-    },
-    {
-      "slug": "rei",
-      "projectId": "nfn13YXA",
-      "title": "Roughly Enough Items (REI)",
-      "projectType": "mod",
-      "versionId": "QEiKPzyl",
-      "versionNumber": "21.11.816+fabric",
-      "versionType": "release",
-      "path": "mods/RoughlyEnoughItems-21.11.816-fabric.jar",
-      "filename": "RoughlyEnoughItems-21.11.816-fabric.jar",
-      "url": "https://cdn.modrinth.com/data/nfn13YXA/versions/QEiKPzyl/RoughlyEnoughItems-21.11.816-fabric.jar",
-      "fileSize": 2480689,
-      "hashes": {
-        "sha1": "86aebb79a49a57f3a872783ebc8bb624fb26f933",
-        "sha512": "148faa891db9868594dde20581530d76da88e15044ddf715c25f16a18399e9bff1ac368e947aff6be01efb05b28bc3872d1a44786e1ffeedd9f50733cb513a55"
-      },
-      "env": {
-        "client": "required",
-        "server": "unsupported"
-      },
-      "isDependency": false,
-      "enableInOptions": false
-    },
-    {
-      "slug": "searchables",
-      "projectId": "fuuu3xnx",
-      "title": "Searchables",
-      "projectType": "mod",
-      "versionId": "8t7XWQgt",
-      "versionNumber": "1.0.4",
-      "versionType": "release",
-      "path": "mods/Searchables-fabric-1.21.11-1.0.4.jar",
-      "filename": "Searchables-fabric-1.21.11-1.0.4.jar",
-      "url": "https://cdn.modrinth.com/data/fuuu3xnx/versions/8t7XWQgt/Searchables-fabric-1.21.11-1.0.4.jar",
-      "fileSize": 79919,
-      "hashes": {
-        "sha1": "32d0edf6f65aa9d7b33312a14cd5125aad189850",
-        "sha512": "e9b3d4d1fe7297d4476db1c9f909c209da360c46e7a5a0fef691e43d8fe6a2ba28fdb9e5afc393289785f0ed392252c98896b231901f29e31d01d430a3b55a07"
-      },
-      "env": {
-        "client": "required",
-        "server": "unsupported"
-      },
-      "isDependency": true,
-      "enableInOptions": false
-    },
-    {
-      "slug": "skyblocker-liap",
-      "projectId": "y6DuFGwJ",
-      "title": "Skyblocker \u2022 Hypixel Skyblock",
-      "projectType": "mod",
-      "versionId": "7MTtY24j",
-      "versionNumber": "v6.5.2+1.21.11",
-      "versionType": "release",
-      "path": "mods/skyblocker-6.5.2+1.21.11.jar",
-      "filename": "skyblocker-6.5.2+1.21.11.jar",
-      "url": "https://cdn.modrinth.com/data/y6DuFGwJ/versions/7MTtY24j/skyblocker-6.5.2%2B1.21.11.jar",
-      "fileSize": 19029977,
-      "hashes": {
-        "sha1": "0c9e1b555272305e83d707ec268713ee2762e468",
-        "sha512": "61c8a384f5fbb725a868631386dadd6823ad7a9055b7b847e04da094bb962bdd9805575d7facc98f60364ddba04c556dcc34a63297e0959647abb094504228fd"
-      },
-      "env": {
-        "client": "required",
-        "server": "unsupported"
-      },
-      "isDependency": false,
-      "enableInOptions": false
-    },
-    {
-      "slug": "skyhanni",
-      "projectId": "byNkmv5G",
-      "title": "SkyHanni for Hypixel SkyBlock",
-      "projectType": "mod",
-      "versionId": "9rsQ2w2j",
-      "versionNumber": "7.0.0",
-      "versionType": "release",
-      "path": "mods/SkyHanni-7.0.0-mc1.21.11.jar",
-      "filename": "SkyHanni-7.0.0-mc1.21.11.jar",
-      "url": "https://cdn.modrinth.com/data/byNkmv5G/versions/9rsQ2w2j/SkyHanni-7.0.0-mc1.21.11.jar",
-      "fileSize": 34868856,
-      "hashes": {
-        "sha1": "5b0522748048f376067ebbb22471a4aaf26aee2e",
-        "sha512": "174464cf250ffaab32caacfdc258bd09722c8805f25dad3455faf1ce6a60f45a350c450faa9c5e5a64aad9b3572ee6ae0730b7c5e3fe12a466907cadb895bcb3"
-      },
-      "env": {
-        "client": "required",
-        "server": "unsupported"
-      },
-      "isDependency": false,
-      "enableInOptions": false
-    },
-    {
-      "slug": "sodium",
-      "projectId": "AANobbMI",
-      "title": "Sodium",
-      "projectType": "mod",
-      "versionId": "rkdTcxoT",
-      "versionNumber": "mc1.21.11-0.8.14-fabric",
-      "versionType": "release",
-      "path": "mods/sodium-fabric-0.8.14+mc1.21.11.jar",
-      "filename": "sodium-fabric-0.8.14+mc1.21.11.jar",
-      "url": "https://cdn.modrinth.com/data/AANobbMI/versions/rkdTcxoT/sodium-fabric-0.8.14%2Bmc1.21.11.jar",
-      "fileSize": 1909150,
-      "hashes": {
-        "sha1": "4a8733fe544168068d12fa94b2ab03e6c0c7bf91",
-        "sha512": "04c43f9e8534b87a52c42ffd51b0e344d4ef92dc9cc52da33d13af6a18bf74b05380d2027f1e0db982698d0aff274c42741c1e21b313b0cd75ed3af005fc98d9"
-      },
-      "env": {
-        "client": "required",
-        "server": "unsupported"
-      },
-      "isDependency": false,
-      "enableInOptions": false
-    },
-    {
-      "slug": "sodium-extra",
-      "projectId": "PtjYWJkn",
-      "title": "Sodium Extra",
-      "projectType": "mod",
-      "versionId": "efIKaD8Q",
-      "versionNumber": "mc1.21.11-0.9.5+fabric",
-      "versionType": "release",
-      "path": "mods/sodium-extra-fabric-0.9.5+mc1.21.11.jar",
-      "filename": "sodium-extra-fabric-0.9.5+mc1.21.11.jar",
-      "url": "https://cdn.modrinth.com/data/PtjYWJkn/versions/efIKaD8Q/sodium-extra-fabric-0.9.5%2Bmc1.21.11.jar",
-      "fileSize": 487570,
-      "hashes": {
-        "sha1": "131a81641152efd5feb90bdb643d82726ec1da89",
-        "sha512": "60716a8f0780dcedc230dda3c93265d55d823313a0846d6e7da482ed0c38506e04079ab72629c8c2201f1b248431d0037fc44e9be89e664b507be53a9a1668f4"
+        "sha1": "6c28c979161e173bf4225acf61c9d67813e02402",
+        "sha512": "981670d772d33c463f817d7c93b2197ff3aad482a891795c12ce1d58f9415df436844f6ac8ebad48c15ec450e52c35964dd303aef8bcd53ff773104e0760688d"
       },
       "env": {
         "client": "required",
@@ -630,39 +78,16 @@
       "projectId": "eXts2L7r",
       "title": "Text Placeholder API",
       "projectType": "mod",
-      "versionId": "qxjzQ9xY",
-      "versionNumber": "2.8.2+1.21.10",
+      "versionId": "lXytLqWj",
+      "versionNumber": "3.2.0+26.3",
       "versionType": "release",
-      "path": "mods/placeholder-api-2.8.2+1.21.10.jar",
-      "filename": "placeholder-api-2.8.2+1.21.10.jar",
-      "url": "https://cdn.modrinth.com/data/eXts2L7r/versions/qxjzQ9xY/placeholder-api-2.8.2%2B1.21.10.jar",
-      "fileSize": 268662,
+      "path": "mods/placeholder-api-3.2.0+26.3.jar",
+      "filename": "placeholder-api-3.2.0+26.3.jar",
+      "url": "https://cdn.modrinth.com/data/eXts2L7r/versions/lXytLqWj/placeholder-api-3.2.0%2B26.3.jar",
+      "fileSize": 254959,
       "hashes": {
-        "sha1": "bbdc920ecff993148cd6e81a208536132245ce40",
-        "sha512": "507ab10b7938dcd14d33121b8462649bdbe575cef248e917dfdf7566078ab5d0195ca1add95eae4863de3f652eb56db0a8669a67d5b5344e094d086f9dab5a08"
-      },
-      "env": {
-        "client": "required",
-        "server": "unsupported"
-      },
-      "isDependency": true,
-      "enableInOptions": false
-    },
-    {
-      "slug": "tooltip-scroll",
-      "projectId": "wySVd6d8",
-      "title": "Tooltip Scroll",
-      "projectType": "mod",
-      "versionId": "gBczTI9h",
-      "versionNumber": "1.5.1+1.21.10",
-      "versionType": "release",
-      "path": "mods/tooltip-scroll-1.5.1+1.21.10.jar",
-      "filename": "tooltip-scroll-1.5.1+1.21.10.jar",
-      "url": "https://cdn.modrinth.com/data/wySVd6d8/versions/gBczTI9h/tooltip-scroll-1.5.1%2B1.21.10.jar",
-      "fileSize": 83107,
-      "hashes": {
-        "sha1": "cf4adde9c92d15f1817ee6126ee794633ea1ca9e",
-        "sha512": "ff8b597dc3d64b2b3bab7895fbecf87b239d09e275314035ce61c4fb196d98146142fc476797bfe2459933aa9248c54662dd2f5307d3be22aa3cd02c91bbe682"
+        "sha1": "4c455faa6333dbaef72cedbb91fe4a2a03176741",
+        "sha512": "eb2bb31e51068aad2581b7864ea7b11b1209ba1c2b27551cd5837d9b312b818b73bb47c06374b46b99b73401c62c6b6c115f702c55aed6afd467ad8ad6448de4"
       },
       "env": {
         "client": "required",
@@ -676,16 +101,361 @@
       "projectId": "1eAoo2KR",
       "title": "YetAnotherConfigLib (YACL)",
       "projectType": "mod",
-      "versionId": "pHWDw3Vc",
-      "versionNumber": "3.8.2+1.21.11-fabric",
+      "versionId": "s9SjoFu1",
+      "versionNumber": "3.9.7+26.3-fabric",
       "versionType": "release",
-      "path": "mods/yet_another_config_lib_v3-3.8.2+1.21.11-fabric.jar",
-      "filename": "yet_another_config_lib_v3-3.8.2+1.21.11-fabric.jar",
-      "url": "https://cdn.modrinth.com/data/1eAoo2KR/versions/pHWDw3Vc/yet_another_config_lib_v3-3.8.2%2B1.21.11-fabric.jar",
-      "fileSize": 1126948,
+      "path": "mods/yet_another_config_lib_v3-3.9.7+26.3-fabric.jar",
+      "filename": "yet_another_config_lib_v3-3.9.7+26.3-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/1eAoo2KR/versions/s9SjoFu1/yet_another_config_lib_v3-3.9.7%2B26.3-fabric.jar",
+      "fileSize": 1125377,
       "hashes": {
-        "sha1": "f99cda70903f16dd6927a276150b2762b4d5ab66",
-        "sha512": "392db7d471030cca27483ecf58c626a14cd73d71a18afe6d4173c6b030948b8a925b36e708d4cc2c897dfa3f20a7f23b999fc18aa6d36c156da29037601153ac"
+        "sha1": "e54d86dd4a78f95cd6ec0309d96fae01e661c00d",
+        "sha512": "f3957028dd31cae78f08aee3e768f61bd12c4c8423257d357bc3c1a2172047c769d37901f99775c7ffff1e5ee794025dc72738b2869cab06f1c2811841d68b24"
+      },
+      "env": {
+        "client": "required",
+        "server": "unsupported"
+      },
+      "isDependency": false,
+      "enableInOptions": false
+    },
+    {
+      "slug": "hypixel-mod-api",
+      "projectId": "1A2mKfBx",
+      "title": "Hypixel Mod API",
+      "projectType": "mod",
+      "versionId": "9AogwMDM",
+      "versionNumber": "1.0.3+build.1+mc26.1",
+      "versionType": "release",
+      "path": "mods/HypixelModAPI-1.0.3+build.1+mc26.1.jar",
+      "filename": "HypixelModAPI-1.0.3+build.1+mc26.1.jar",
+      "url": "https://cdn.modrinth.com/data/1A2mKfBx/versions/9AogwMDM/HypixelModAPI-1.0.3%2Bbuild.1%2Bmc26.1.jar",
+      "fileSize": 94311,
+      "hashes": {
+        "sha1": "18090e9696ba704904b57f471c71423cef5997ef",
+        "sha512": "fbbbb1b8460e19661b93dc1d3b51f3d79f69b4e3b12825e595ce8d1c866df4cd00f9903c9c0533d2d2784201c46012c4a59862ba185ffd9ce2ccedc4f14638b1"
+      },
+      "env": {
+        "client": "required",
+        "server": "unsupported"
+      },
+      "isDependency": false,
+      "enableInOptions": false
+    },
+    {
+      "slug": "cloth-config",
+      "projectId": "9s6osm5g",
+      "title": "Cloth Config API",
+      "projectType": "mod",
+      "versionId": "x10ElkQ0",
+      "versionNumber": "26.3.161+fabric",
+      "versionType": "release",
+      "path": "mods/cloth-config-fabric-26.3.161.jar",
+      "filename": "cloth-config-fabric-26.3.161.jar",
+      "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/x10ElkQ0/cloth-config-fabric-26.3.161.jar",
+      "fileSize": 1135028,
+      "hashes": {
+        "sha1": "60a093c15cd1a4c9791648445f06cf1af5c6b35a",
+        "sha512": "6c258fd152cc37d54d08e39a28bcf1e0bf663079f5c49dcd38d4065d9ec74b902de0c65f2bcea0525ed35e4a25da76b0f4c5e88255799e3abca3426d838f86d5"
+      },
+      "env": {
+        "client": "required",
+        "server": "unsupported"
+      },
+      "isDependency": false,
+      "enableInOptions": false
+    },
+    {
+      "slug": "architectury-api",
+      "projectId": "lhGA9TYQ",
+      "title": "Architectury API",
+      "projectType": "mod",
+      "versionId": "BqvOgTp1",
+      "versionNumber": "22.1.7+fabric",
+      "versionType": "release",
+      "path": "mods/architectury-fabric-22.1.7.jar",
+      "filename": "architectury-fabric-22.1.7.jar",
+      "url": "https://cdn.modrinth.com/data/lhGA9TYQ/versions/BqvOgTp1/architectury-fabric-22.1.7.jar",
+      "fileSize": 652866,
+      "hashes": {
+        "sha1": "7dbb13532bb41ec0d8ed3ff541a440260f1bbd1a",
+        "sha512": "fb3f351c63ce6dea91b71b596a63a540e72c964522d537af1ca0f12ca09e57d06d418f9d89463cc5042ad0f6ec4ca9db07dae9f1225928ebdb1669d7bb902bdb"
+      },
+      "env": {
+        "client": "required",
+        "server": "unsupported"
+      },
+      "isDependency": false,
+      "enableInOptions": false
+    },
+    {
+      "slug": "creativecore",
+      "projectId": "OsZiaDHq",
+      "title": "CreativeCore",
+      "projectType": "mod",
+      "versionId": "pB8O6fTf",
+      "versionNumber": "2.14.25",
+      "versionType": "release",
+      "path": "mods/CreativeCore_FABRIC_v2.14.25_mc26.3.jar",
+      "filename": "CreativeCore_FABRIC_v2.14.25_mc26.3.jar",
+      "url": "https://cdn.modrinth.com/data/OsZiaDHq/versions/pB8O6fTf/CreativeCore_FABRIC_v2.14.25_mc26.3.jar",
+      "fileSize": 1422746,
+      "hashes": {
+        "sha1": "4d28a1ccab6a6d6709472ee3fb23c6e06f291830",
+        "sha512": "850a061691e57815ba9ab5df9c6ff2ab2a452496660059fec0c6fdeb10cee18b3fd67b3f7b7c5aea5725db5da1df2df68a0b5d9cc04c0ba251524aabac2f4890"
+      },
+      "env": {
+        "client": "required",
+        "server": "unsupported"
+      },
+      "isDependency": false,
+      "enableInOptions": false
+    },
+    {
+      "slug": "searchables",
+      "projectId": "fuuu3xnx",
+      "title": "Searchables",
+      "projectType": "mod",
+      "versionId": "wV79bLRS",
+      "versionNumber": "1.0.3",
+      "versionType": "release",
+      "path": "mods/Searchables-fabric-26.3-1.0.3.jar",
+      "filename": "Searchables-fabric-26.3-1.0.3.jar",
+      "url": "https://cdn.modrinth.com/data/fuuu3xnx/versions/wV79bLRS/Searchables-fabric-26.3-1.0.3.jar",
+      "fileSize": 79857,
+      "hashes": {
+        "sha1": "2712ba020dd0d373fb39c399c89497340e290117",
+        "sha512": "70d4b55990beaa0a5902d8d1b92243430a0e3abaab177dd2273c0996fba6eac566f727802f78be3a9498feac71f7e83b500d0844ae30f33666cf90ee7f167b35"
+      },
+      "env": {
+        "client": "required",
+        "server": "unsupported"
+      },
+      "isDependency": false,
+      "enableInOptions": false
+    },
+    {
+      "slug": "oneconfig",
+      "projectId": "AibBIVmj",
+      "title": "OneConfig",
+      "projectType": "mod",
+      "versionId": "T3RiTrP6",
+      "versionNumber": "v1.11.1",
+      "versionType": "release",
+      "path": "mods/OneConfig-26.3-fabric-1.11.1.jar",
+      "filename": "OneConfig-26.3-fabric-1.11.1.jar",
+      "url": "https://cdn.modrinth.com/data/AibBIVmj/versions/T3RiTrP6/OneConfig-26.3-fabric-1.11.1.jar",
+      "fileSize": 15081529,
+      "hashes": {
+        "sha1": "a994e3e3a8c4b284abe08c2b9c3718fe51068cce",
+        "sha512": "516d56b606a69e4df2c2e6aca6c966395e90b00dca73d33ca5cd019deb664c8b06ec179db1a379e991e1a033d7fe289fe227f16b782a26b8e481ae4c08a8d1a7"
+      },
+      "env": {
+        "client": "required",
+        "server": "unsupported"
+      },
+      "isDependency": false,
+      "enableInOptions": false
+    },
+    {
+      "slug": "polycompose",
+      "projectId": "eHe8QhtD",
+      "title": "PolyCompose",
+      "projectType": "mod",
+      "versionId": "xExEoH3E",
+      "versionNumber": "v3.1.4",
+      "versionType": "release",
+      "path": "mods/polycompose-26.3-fabric-3.1.4.jar",
+      "filename": "polycompose-26.3-fabric-3.1.4.jar",
+      "url": "https://cdn.modrinth.com/data/eHe8QhtD/versions/xExEoH3E/polycompose-26.3-fabric-3.1.4.jar",
+      "fileSize": 15883124,
+      "hashes": {
+        "sha1": "57dd1da65780e44c016709e78fb247bae63afe45",
+        "sha512": "f657bb45106e7b30d9366d0cd9b4b8ed4f8222ac52aafe46ded9cc47151f0faf184445c1e6d19226ebac69ed50873d27de607040772cfcbb5dfb0f5b417267af"
+      },
+      "env": {
+        "client": "required",
+        "server": "unsupported"
+      },
+      "isDependency": false,
+      "enableInOptions": false
+    },
+    {
+      "slug": "ukulib",
+      "projectId": "Y8uFrUil",
+      "title": "ukulib",
+      "projectType": "mod",
+      "versionId": "CzNkLp0r",
+      "versionNumber": "2.2.1+26.3-fabric",
+      "versionType": "release",
+      "path": "mods/ukulib-fabric-2.2.1+26.3.jar",
+      "filename": "ukulib-fabric-2.2.1+26.3.jar",
+      "url": "https://cdn.modrinth.com/data/Y8uFrUil/versions/CzNkLp0r/ukulib-fabric-2.2.1%2B26.3.jar",
+      "fileSize": 450742,
+      "hashes": {
+        "sha1": "8a2fe6b71fef02315af4484b9d9f25a743e15c00",
+        "sha512": "dfbab76c1f42bc16f07d01a0a92a5bc480e70e2d80ed013f1ebf5885609c8b716b2c44830c992b1f74c710d1fa1e2153a54a84c7c94e83c63201bb6031bde10d"
+      },
+      "env": {
+        "client": "required",
+        "server": "unsupported"
+      },
+      "isDependency": false,
+      "enableInOptions": false
+    },
+    {
+      "slug": "sodium",
+      "projectId": "AANobbMI",
+      "title": "Sodium",
+      "projectType": "mod",
+      "versionId": "tFcTKXDx",
+      "versionNumber": "mc26.3-0.9.3-fabric",
+      "versionType": "release",
+      "path": "mods/sodium-fabric-0.9.3+mc26.3.jar",
+      "filename": "sodium-fabric-0.9.3+mc26.3.jar",
+      "url": "https://cdn.modrinth.com/data/AANobbMI/versions/tFcTKXDx/sodium-fabric-0.9.3%2Bmc26.3.jar",
+      "fileSize": 1914989,
+      "hashes": {
+        "sha1": "818009279d57d8c8c4fa814e685e7c9122f7677f",
+        "sha512": "fa087631e4677b571336974452ba2d21360c4f844325c1fe1695ee3907c3679212aea9081405c6793d55930b88661d62b615342453719a27cf11184946603dc4"
+      },
+      "env": {
+        "client": "required",
+        "server": "unsupported"
+      },
+      "isDependency": false,
+      "enableInOptions": false
+    },
+    {
+      "slug": "lithium",
+      "projectId": "gvQqBUqZ",
+      "title": "Lithium",
+      "projectType": "mod",
+      "versionId": "rdd6X1L9",
+      "versionNumber": "mc26.3-0.26.5-fabric",
+      "versionType": "release",
+      "path": "mods/lithium-fabric-0.26.5+mc26.3.jar",
+      "filename": "lithium-fabric-0.26.5+mc26.3.jar",
+      "url": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/rdd6X1L9/lithium-fabric-0.26.5%2Bmc26.3.jar",
+      "fileSize": 924082,
+      "hashes": {
+        "sha1": "ea61a6f4b777b6ed9fad82fae361fd72ead710ec",
+        "sha512": "291b058673d634dca6cc64c1342923e75dfe9764e51ce82b778563f80627cf750510c2834cfa0480cfbb7d5b5b409627c27cc3113963955138caedb2e305d80f"
+      },
+      "env": {
+        "client": "required",
+        "server": "unsupported"
+      },
+      "isDependency": false,
+      "enableInOptions": false
+    },
+    {
+      "slug": "ferrite-core",
+      "projectId": "uXXizFIs",
+      "title": "FerriteCore",
+      "projectType": "mod",
+      "versionId": "d5ddUdiB",
+      "versionNumber": "9.0.0-fabric",
+      "versionType": "release",
+      "path": "mods/ferritecore-9.0.0-fabric.jar",
+      "filename": "ferritecore-9.0.0-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/uXXizFIs/versions/d5ddUdiB/ferritecore-9.0.0-fabric.jar",
+      "fileSize": 72677,
+      "hashes": {
+        "sha1": "eac76ff0f3753422c61b2c44487d0d195d88d4bc",
+        "sha512": "d81fa97e11784c19d42f89c2f433831d007603dd7193cee45fa177e4a6a9c52b384b198586e04a0f7f63cd996fed713322578bde9a8db57e1188854ae5cbe584"
+      },
+      "env": {
+        "client": "required",
+        "server": "unsupported"
+      },
+      "isDependency": false,
+      "enableInOptions": false
+    },
+    {
+      "slug": "entityculling",
+      "projectId": "NNAgCjsB",
+      "title": "Entity Culling",
+      "projectType": "mod",
+      "versionId": "42iHT1ru",
+      "versionNumber": "1.12.2",
+      "versionType": "release",
+      "path": "mods/entityculling-fabric-1.12.2-mc26.3.jar",
+      "filename": "entityculling-fabric-1.12.2-mc26.3.jar",
+      "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/42iHT1ru/entityculling-fabric-1.12.2-mc26.3.jar",
+      "fileSize": 1522839,
+      "hashes": {
+        "sha1": "56c3a85e1e665526861a701e6fcd0d65e922dd11",
+        "sha512": "501bd756285ebbd887a63d57c4680da5d7b21877b07928ed6cbd33c354ecb7a288f1d62d60d83e6b7ffb22406ee3b1b53ec874a05f0daba790392fbf0a5c7d0c"
+      },
+      "env": {
+        "client": "required",
+        "server": "unsupported"
+      },
+      "isDependency": false,
+      "enableInOptions": false
+    },
+    {
+      "slug": "immediatelyfast",
+      "projectId": "5ZwdcRci",
+      "title": "ImmediatelyFast",
+      "projectType": "mod",
+      "versionId": "3MP9UR23",
+      "versionNumber": "1.17.1+26.3-fabric",
+      "versionType": "release",
+      "path": "mods/ImmediatelyFast-Fabric-1.17.1+26.3.jar",
+      "filename": "ImmediatelyFast-Fabric-1.17.1+26.3.jar",
+      "url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/3MP9UR23/ImmediatelyFast-Fabric-1.17.1%2B26.3.jar",
+      "fileSize": 99586,
+      "hashes": {
+        "sha1": "f565bbeb201f2305e81761429d3f1f47e1c3a321",
+        "sha512": "8e139589fd995bce3d485a34d92a07243964212f7ed2e4fc2f6de5b9a74d0f59b03252e7ce40c64e006cf3e21bed5de27b830d33ef048b286e041f6178ad8428"
+      },
+      "env": {
+        "client": "required",
+        "server": "unsupported"
+      },
+      "isDependency": false,
+      "enableInOptions": false
+    },
+    {
+      "slug": "sodium-extra",
+      "projectId": "PtjYWJkn",
+      "title": "Sodium Extra",
+      "projectType": "mod",
+      "versionId": "x7dhlTg5",
+      "versionNumber": "mc26.3-0.9.7+fabric",
+      "versionType": "release",
+      "path": "mods/sodium-extra-fabric-0.9.7+mc26.3.jar",
+      "filename": "sodium-extra-fabric-0.9.7+mc26.3.jar",
+      "url": "https://cdn.modrinth.com/data/PtjYWJkn/versions/x7dhlTg5/sodium-extra-fabric-0.9.7%2Bmc26.3.jar",
+      "fileSize": 483057,
+      "hashes": {
+        "sha1": "222c261b80f40b0cd7ebbcda2077fd3ccc87169e",
+        "sha512": "2cd810b93308e3bf9e52276131315d2a887c1c7bf4767581c58e37863171794e67a48d4eb097b21a310ecd93ab544b32ecda1ac5438b0fc1c33ffa2a40fbb0fc"
+      },
+      "env": {
+        "client": "required",
+        "server": "unsupported"
+      },
+      "isDependency": false,
+      "enableInOptions": false
+    },
+    {
+      "slug": "reeses-sodium-options",
+      "projectId": "Bh37bMuy",
+      "title": "Reese's Sodium Options",
+      "projectType": "mod",
+      "versionId": "ldCkhbNP",
+      "versionNumber": "mc26.3-2.2.7+fabric",
+      "versionType": "release",
+      "path": "mods/reeses-sodium-options-fabric-2.2.7+mc26.3.jar",
+      "filename": "reeses-sodium-options-fabric-2.2.7+mc26.3.jar",
+      "url": "https://cdn.modrinth.com/data/Bh37bMuy/versions/ldCkhbNP/reeses-sodium-options-fabric-2.2.7%2Bmc26.3.jar",
+      "fileSize": 269026,
+      "hashes": {
+        "sha1": "08bb4368739d3d9aeccb1b4c893997dbd9afd42e",
+        "sha512": "754d50983e42f2fdeef6fd0b0242d7d7ed22eb7a92c0a827c05ce67263042463698fb8a234c6d49d8c8346a4287c1cc7971cf0ee5cd490980d85eaaedfdab612"
       },
       "env": {
         "client": "required",
@@ -699,16 +469,453 @@
       "projectId": "w7ThoJFB",
       "title": "Zoomify (Zoom)",
       "projectType": "mod",
-      "versionId": "gI5KZI8V",
-      "versionNumber": "2.15.2+1.21.11",
+      "versionId": "x1VV74PR",
+      "versionNumber": "2.17.1+mc26.3",
       "versionType": "release",
-      "path": "mods/zoomify-2.15.2+1.21.11.jar",
-      "filename": "zoomify-2.15.2+1.21.11.jar",
-      "url": "https://cdn.modrinth.com/data/w7ThoJFB/versions/gI5KZI8V/zoomify-2.15.2%2B1.21.11.jar",
-      "fileSize": 873443,
+      "path": "mods/zoomify-2.17.1+mc26.3-universal.jar",
+      "filename": "zoomify-2.17.1+mc26.3-universal.jar",
+      "url": "https://cdn.modrinth.com/data/w7ThoJFB/versions/x1VV74PR/zoomify-2.17.1%2Bmc26.3-universal.jar",
+      "fileSize": 580539,
       "hashes": {
-        "sha1": "e1f738a9026e9f087d96861935f994b010b8131a",
-        "sha512": "de9d6097445175f6ef3e93475136fd67d29fc14fd26a6f19e63714efa6cf0961af5d270a95b65c4099a38517c3f91815fe4a1aa21b0acd84230398be2a6e3e24"
+        "sha1": "d8ec7d073d20ad570590bc5190eff1afb66d01de",
+        "sha512": "f1f66b905c651bb54b51c22c39cc49073bc59b326e78994dc739396327bb9c50bdc7d4ee07047465339938ee54b039e988d4993a240b5773f846718f7593c746"
+      },
+      "env": {
+        "client": "required",
+        "server": "unsupported"
+      },
+      "isDependency": false,
+      "enableInOptions": false
+    },
+    {
+      "slug": "gamma-utils",
+      "projectId": "wdLuzzEP",
+      "title": "Gamma Utils (Fullbright)",
+      "projectType": "mod",
+      "versionId": "k6ywOirE",
+      "versionNumber": "3.2.2+Fabric",
+      "versionType": "release",
+      "path": "mods/Gamma-Utils-Fabric-3.2.2+mc26.3.jar",
+      "filename": "Gamma-Utils-Fabric-3.2.2+mc26.3.jar",
+      "url": "https://cdn.modrinth.com/data/wdLuzzEP/versions/k6ywOirE/Gamma-Utils-Fabric-3.2.2%2Bmc26.3.jar",
+      "fileSize": 103107,
+      "hashes": {
+        "sha1": "98c1ca5bfd1ec3b2ab992323bd3f8fd957b4066d",
+        "sha512": "6cc6029537b7741af1c7b36a9f44e22bf379c4851c4d44918acc24d2d74009d4739eb1a1296078ac2b8d3d9430083b9452a168059d3ca090394656adbad02575"
+      },
+      "env": {
+        "client": "required",
+        "server": "unsupported"
+      },
+      "isDependency": false,
+      "enableInOptions": false
+    },
+    {
+      "slug": "continuity",
+      "projectId": "1IjD5062",
+      "title": "Continuity",
+      "projectType": "mod",
+      "versionId": "Jt2sCWTQ",
+      "versionNumber": "3.0.1+26.3",
+      "versionType": "release",
+      "path": "mods/continuity-3.0.1+26.3.jar",
+      "filename": "continuity-3.0.1+26.3.jar",
+      "url": "https://cdn.modrinth.com/data/1IjD5062/versions/Jt2sCWTQ/continuity-3.0.1%2B26.3.jar",
+      "fileSize": 1002033,
+      "hashes": {
+        "sha1": "63d51781b2c87e3b4b4ca98a133db8c98d3f2afb",
+        "sha512": "1ec1e3b2f73c26b19445d664822a8936e9076f4d8855a2ed5fac19786daa8da42da8fdc9526c4a53c227a82819a87ad8e73d5b4fc003f6519c50454c33014f04"
+      },
+      "env": {
+        "client": "required",
+        "server": "unsupported"
+      },
+      "isDependency": false,
+      "enableInOptions": false
+    },
+    {
+      "slug": "skyblocker-liap",
+      "projectId": "y6DuFGwJ",
+      "title": "Skyblocker \u2022 Hypixel Skyblock",
+      "projectType": "mod",
+      "versionId": "omC5JaVp",
+      "versionNumber": "v6.12.0-beta.1+26.3",
+      "versionType": "beta",
+      "path": "mods/skyblocker-6.12.0-beta.1+26.3.jar",
+      "filename": "skyblocker-6.12.0-beta.1+26.3.jar",
+      "url": "https://cdn.modrinth.com/data/y6DuFGwJ/versions/omC5JaVp/skyblocker-6.12.0-beta.1%2B26.3.jar",
+      "fileSize": 20038487,
+      "hashes": {
+        "sha1": "9dfab103cf61bccb79e5254afb27fe4858ec8bd6",
+        "sha512": "364da0bf729ea792980a12ba46d44376865da64c475d9286deda2bf36116aca967af4725936c9def8abb77699a436163f44ef8a01f514cd9785296b0a6a7e639"
+      },
+      "env": {
+        "client": "required",
+        "server": "unsupported"
+      },
+      "isDependency": false,
+      "enableInOptions": false
+    },
+    {
+      "slug": "skyhanni",
+      "projectId": "byNkmv5G",
+      "title": "SkyHanni for Hypixel SkyBlock",
+      "projectType": "mod",
+      "versionId": "JvY4NpY8",
+      "versionNumber": "9.8.0",
+      "versionType": "beta",
+      "path": "mods/SkyHanni-9.8.0-mc26.3.jar",
+      "filename": "SkyHanni-9.8.0-mc26.3.jar",
+      "url": "https://cdn.modrinth.com/data/byNkmv5G/versions/JvY4NpY8/SkyHanni-9.8.0-mc26.3.jar",
+      "fileSize": 29569654,
+      "hashes": {
+        "sha1": "23bfea52b07522086eabf11f081cac77e285501d",
+        "sha512": "75c178a8e3551d47fba4b2ed93b5fa31dc6c42c6c8bcd4bcfed58e6628d747aa58404c2bf9c118f6717f1d51e69699205e209e95ef22a57fea256c9dd24ef62b"
+      },
+      "env": {
+        "client": "required",
+        "server": "unsupported"
+      },
+      "isDependency": false,
+      "enableInOptions": false
+    },
+    {
+      "slug": "catharsis",
+      "projectId": "fc4wBpRx",
+      "title": "Catharsis",
+      "projectType": "mod",
+      "versionId": "EMN41BXt",
+      "versionNumber": "1.0.0-beta.23",
+      "versionType": "beta",
+      "path": "mods/Catharsis-1.0.0-beta.23-26.3.jar",
+      "filename": "Catharsis-1.0.0-beta.23-26.3.jar",
+      "url": "https://cdn.modrinth.com/data/fc4wBpRx/versions/EMN41BXt/Catharsis-1.0.0-beta.23-26.3.jar",
+      "fileSize": 7890981,
+      "hashes": {
+        "sha1": "b254e303a4ff1c61b556e2efefb2ebe0428234a2",
+        "sha512": "837af03d837b449dae1dab14214e2a86a0993b7d8c28985d703380323d1dd23c51f63d3c662beb50be9ba6ec9b001363ea3060c532d9634f93e8aff40b6ded23"
+      },
+      "env": {
+        "client": "required",
+        "server": "unsupported"
+      },
+      "isDependency": false,
+      "enableInOptions": false
+    },
+    {
+      "slug": "resourcepackcached",
+      "projectId": "d4phKsx2",
+      "title": "ResourcePackCached",
+      "projectType": "mod",
+      "versionId": "IM1rEA8n",
+      "versionNumber": "1.3.0-fabric",
+      "versionType": "release",
+      "path": "mods/rpc-1.3.0+26.1-26.3-fabric.jar",
+      "filename": "rpc-1.3.0+26.1-26.3-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/d4phKsx2/versions/IM1rEA8n/rpc-1.3.0%2B26.1-26.3-fabric.jar",
+      "fileSize": 22126,
+      "hashes": {
+        "sha1": "2cf605e16b6c5483a73c20e4893f741d36219d99",
+        "sha512": "ee915860b8bdd431e4c863b1ace1099df695d110d122bd6c6830ad43c77150b6d3d937696dd5ca7a9f6806ecd1fda9a06a64c14ee837ac42fb1f188dc0531fd3"
+      },
+      "env": {
+        "client": "required",
+        "server": "unsupported"
+      },
+      "isDependency": false,
+      "enableInOptions": false
+    },
+    {
+      "slug": "forcecloseworldloadingscreen",
+      "projectId": "blWBX5n1",
+      "title": "kennytvs-epic-force-close-loading-screen-mod-for-fabric",
+      "projectType": "mod",
+      "versionId": "6XQXbIMc",
+      "versionNumber": "2.3.7",
+      "versionType": "release",
+      "path": "mods/forcecloseloadingscreen-2.3.7.jar",
+      "filename": "forcecloseloadingscreen-2.3.7.jar",
+      "url": "https://cdn.modrinth.com/data/blWBX5n1/versions/6XQXbIMc/forcecloseloadingscreen-2.3.7.jar",
+      "fileSize": 120517,
+      "hashes": {
+        "sha1": "9e7fcba8155ef97062d77a5c8929900674740258",
+        "sha512": "ff095f0f74850888f548573358ca1993c9a76b647bbe05faec121846e3b453c6348e2094d51ad466781e915b3332b99bac8acbd12583b45e52a2b7015d3d8fc8"
+      },
+      "env": {
+        "client": "required",
+        "server": "unsupported"
+      },
+      "isDependency": false,
+      "enableInOptions": false
+    },
+    {
+      "slug": "raised",
+      "projectId": "nCQRBEiR",
+      "title": "Raised",
+      "projectType": "mod",
+      "versionId": "XeTvS6Rx",
+      "versionNumber": "Fabric-26.3-6.0.2",
+      "versionType": "release",
+      "path": "mods/raised-fabric-26.3-6.0.2.jar",
+      "filename": "raised-fabric-26.3-6.0.2.jar",
+      "url": "https://cdn.modrinth.com/data/nCQRBEiR/versions/XeTvS6Rx/raised-fabric-26.3-6.0.2.jar",
+      "fileSize": 131253,
+      "hashes": {
+        "sha1": "7c158f661b0ca9f1299b87db598203c962ff701a",
+        "sha512": "57e6e651cde34fbd889bbff100577d5756f8d6dc1f66073a3c7512754b05b8ef3960951fbf6af641df5ec60cc4753869750cb9c4ecf97a7c09a828d848fe122e"
+      },
+      "env": {
+        "client": "required",
+        "server": "unsupported"
+      },
+      "isDependency": false,
+      "enableInOptions": false
+    },
+    {
+      "slug": "no-chat-reports",
+      "projectId": "qQyHxfxd",
+      "title": "No Chat Reports",
+      "projectType": "mod",
+      "versionId": "e3GIS0Ep",
+      "versionNumber": "Fabric-MC26.3-v2.21.3",
+      "versionType": "release",
+      "path": "mods/NoChatReports-FABRIC-MC26.3-v2.21.3.jar",
+      "filename": "NoChatReports-FABRIC-MC26.3-v2.21.3.jar",
+      "url": "https://cdn.modrinth.com/data/qQyHxfxd/versions/e3GIS0Ep/NoChatReports-FABRIC-MC26.3-v2.21.3.jar",
+      "fileSize": 226791,
+      "hashes": {
+        "sha1": "ff1da7f333f93dbe46db3f6784ea803e7baddcac",
+        "sha512": "bf0730ff3a9119c4addc97ac09aeda6f14a4c69d477a4f8fcec6cda178bdd1c438b2b165d064e1d0dc1a97ed2de6d1cf791f67446b66bd24544b95acdbf5d0b8"
+      },
+      "env": {
+        "client": "required",
+        "server": "unsupported"
+      },
+      "isDependency": false,
+      "enableInOptions": false
+    },
+    {
+      "slug": "skyblock-enhanced-storage",
+      "projectId": "ICyROmSc",
+      "title": "Skyblock Enhanced Storage",
+      "projectType": "mod",
+      "versionId": "syzLGov9",
+      "versionNumber": "v2.0.0-mc26.3",
+      "versionType": "release",
+      "path": "mods/enhanced_storage-2.0.0+26.3.jar",
+      "filename": "enhanced_storage-2.0.0+26.3.jar",
+      "url": "https://cdn.modrinth.com/data/ICyROmSc/versions/syzLGov9/enhanced_storage-2.0.0%2B26.3.jar",
+      "fileSize": 556390,
+      "hashes": {
+        "sha1": "f978f4ebf40c0cddc4d65c459187a2e63f67b6de",
+        "sha512": "5a16cab10b157d735ab2c11c177669efb0c30492a85a052ea82c46f5117c9002aac30f0ad25069e98558f5799a3d39d4ecc86df2ee8d2c230f642ce39337e907"
+      },
+      "env": {
+        "client": "required",
+        "server": "unsupported"
+      },
+      "isDependency": false,
+      "enableInOptions": false
+    },
+    {
+      "slug": "ui-lib",
+      "projectId": "AOEDs9Al",
+      "title": "UI Lib",
+      "projectType": "mod",
+      "versionId": "ALJXpLCo",
+      "versionNumber": "22.1.0",
+      "versionType": "release",
+      "path": "mods/uilib-fabric-22.1.0.jar",
+      "filename": "uilib-fabric-22.1.0.jar",
+      "url": "https://cdn.modrinth.com/data/AOEDs9Al/versions/ALJXpLCo/uilib-fabric-22.1.0.jar",
+      "fileSize": 104251,
+      "hashes": {
+        "sha1": "5c4f86b2a3c13cfa29fb061f31fdb7d5d2267816",
+        "sha512": "72a8ee61a79f444d6b33ce5754885f5eb270354b83611ee9c51b36b473c2e06eb516310bab20d4ab7545cfef62b3a9e5a0ec565606caab6d7081456b90b51e90"
+      },
+      "env": {
+        "client": "required",
+        "server": "unsupported"
+      },
+      "isDependency": false,
+      "enableInOptions": false
+    },
+    {
+      "slug": "rei",
+      "projectId": "nfn13YXA",
+      "title": "Roughly Enough Items (REI)",
+      "projectType": "mod",
+      "versionId": "rKsAE6bX",
+      "versionNumber": "26.3.824+fabric",
+      "versionType": "release",
+      "path": "mods/RoughlyEnoughItems-26.3.824.jar",
+      "filename": "RoughlyEnoughItems-26.3.824.jar",
+      "url": "https://cdn.modrinth.com/data/nfn13YXA/versions/rKsAE6bX/RoughlyEnoughItems-26.3.824.jar",
+      "fileSize": 2421605,
+      "hashes": {
+        "sha1": "b7bfe27288f68027fab7277f4cf84b9d243f8978",
+        "sha512": "7724d8e8dc50248641686c878b6b60736572c49e0cd8c71640c1c57fe85aed9941cad8ff7806b923903253da3540ff3df9bf619d701f50b904990fa7cdd59ee9"
+      },
+      "env": {
+        "client": "required",
+        "server": "unsupported"
+      },
+      "isDependency": false,
+      "enableInOptions": false
+    },
+    {
+      "slug": "aaron-mod",
+      "projectId": "axe0DxiW",
+      "title": "Aaron\u2019s Mod",
+      "projectType": "mod",
+      "versionId": "CRPhv4f5",
+      "versionNumber": "3.2.0+26.3",
+      "versionType": "release",
+      "path": "mods/aaron-mod-3.2.0+26.3.jar",
+      "filename": "aaron-mod-3.2.0+26.3.jar",
+      "url": "https://cdn.modrinth.com/data/axe0DxiW/versions/CRPhv4f5/aaron-mod-3.2.0%2B26.3.jar",
+      "fileSize": 2599690,
+      "hashes": {
+        "sha1": "cbf0116a8afc7abc33eb45a89105545ab9c90bcb",
+        "sha512": "417407cb19b4a136c4f5688dab4770fc9d77870fa7fa32797bbdd176f5088cc83857dd32cbbf76841fc752b8eb8848855ab1470f33dcf2cde98ef3343378a619"
+      },
+      "env": {
+        "client": "required",
+        "server": "unsupported"
+      },
+      "isDependency": false,
+      "enableInOptions": false
+    },
+    {
+      "slug": "animations",
+      "projectId": "4Hfmgaef",
+      "title": "OverflowAnimations (Old Animations)",
+      "projectType": "mod",
+      "versionId": "9Ao3PMG5",
+      "versionNumber": "5.1.13",
+      "versionType": "release",
+      "path": "mods/overflowanimations-5.1.13+26.3-fabric.jar",
+      "filename": "overflowanimations-5.1.13+26.3-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/4Hfmgaef/versions/9Ao3PMG5/overflowanimations-5.1.13%2B26.3-fabric.jar",
+      "fileSize": 1308409,
+      "hashes": {
+        "sha1": "4639c6646d13156f027d71d2335d51ad763c4f7a",
+        "sha512": "029f4af864a42b952ba4d9cce9db688ae29f18485f2310f183bcc32e257db6334b7eec1746facf148f86538e772119a5a3206569b8066cd2628bacfc9bd63977"
+      },
+      "env": {
+        "client": "required",
+        "server": "unsupported"
+      },
+      "isDependency": false,
+      "enableInOptions": false
+    },
+    {
+      "slug": "block-outline-customizer",
+      "projectId": "izMzA6Lo",
+      "title": "Block Outline Customizer",
+      "projectType": "mod",
+      "versionId": "RRBMKmLu",
+      "versionNumber": "1.5.0",
+      "versionType": "release",
+      "path": "mods/boc-26.3-fabric-1.5.0.jar",
+      "filename": "boc-26.3-fabric-1.5.0.jar",
+      "url": "https://cdn.modrinth.com/data/izMzA6Lo/versions/RRBMKmLu/boc-26.3-fabric-1.5.0.jar",
+      "fileSize": 82464,
+      "hashes": {
+        "sha1": "2c70261e4a79772afb92b73b83cfec6b7143b1bc",
+        "sha512": "75c6104ea615937d509939e6674a238f470d270d2f17b71fe5ac1e87f4ec32993c7ccad923864be6c16466fc3dd0f2bf54b6795334a49db3d0a540a9a6070023"
+      },
+      "env": {
+        "client": "required",
+        "server": "unsupported"
+      },
+      "isDependency": false,
+      "enableInOptions": false
+    },
+    {
+      "slug": "itemphysic-lite",
+      "projectId": "OuyCgP8t",
+      "title": "ItemPhysic Lite",
+      "projectType": "mod",
+      "versionId": "1olTsx7b",
+      "versionNumber": "1.6.13",
+      "versionType": "release",
+      "path": "mods/ItemPhysicLite_FABRIC_v1.6.13_mc26.3.jar",
+      "filename": "ItemPhysicLite_FABRIC_v1.6.13_mc26.3.jar",
+      "url": "https://cdn.modrinth.com/data/OuyCgP8t/versions/1olTsx7b/ItemPhysicLite_FABRIC_v1.6.13_mc26.3.jar",
+      "fileSize": 28095,
+      "hashes": {
+        "sha1": "79dc4f5cc949fd66fa99f21aa838d067a846f6a0",
+        "sha512": "300d2793b585b6dadd16ab8dcc0a6967bf484d90b69a8e3aa15d303f5c0e7a39cc2ebb0c41a42873719c782ead7586a4a528d50e9c09bda0470b3f3d8f5b6c90"
+      },
+      "env": {
+        "client": "required",
+        "server": "unsupported"
+      },
+      "isDependency": false,
+      "enableInOptions": false
+    },
+    {
+      "slug": "tooltip-scroll",
+      "projectId": "wySVd6d8",
+      "title": "Tooltip Scroll",
+      "projectType": "mod",
+      "versionId": "rm6CQ5U2",
+      "versionNumber": "1.5.3+26.3",
+      "versionType": "release",
+      "path": "mods/tooltip-scroll-1.5.3+26.3.jar",
+      "filename": "tooltip-scroll-1.5.3+26.3.jar",
+      "url": "https://cdn.modrinth.com/data/wySVd6d8/versions/rm6CQ5U2/tooltip-scroll-1.5.3%2B26.3.jar",
+      "fileSize": 90308,
+      "hashes": {
+        "sha1": "75d309a89c2830fdc9168f1548f5bfb1a1df2d6b",
+        "sha512": "4585c19d1b4ee67edb37629f560006470fa17a2fa274466cdfee3d04f6343dc3c0eae625ac4a4ffa2a55d3013ba42e41bfa89c462a881178616e74f212ea5003"
+      },
+      "env": {
+        "client": "required",
+        "server": "unsupported"
+      },
+      "isDependency": false,
+      "enableInOptions": false
+    },
+    {
+      "slug": "controlling",
+      "projectId": "xv94TkTM",
+      "title": "Controlling",
+      "projectType": "mod",
+      "versionId": "V6AbRm67",
+      "versionNumber": "26.3.4",
+      "versionType": "release",
+      "path": "mods/Controlling-fabric-26.3-26.3.4.jar",
+      "filename": "Controlling-fabric-26.3-26.3.4.jar",
+      "url": "https://cdn.modrinth.com/data/xv94TkTM/versions/V6AbRm67/Controlling-fabric-26.3-26.3.4.jar",
+      "fileSize": 87230,
+      "hashes": {
+        "sha1": "c08b9b1ab6e5850c869ae4c22aa8205d164f7304",
+        "sha512": "a3b4d3f5d764421c247c61251a0ee60a612dd2c2df35a998341b910f2e502a514b20aad3cb47df0a202a62e84edaf512bb27331406553e6ea9203410e9c04751"
+      },
+      "env": {
+        "client": "required",
+        "server": "unsupported"
+      },
+      "isDependency": false,
+      "enableInOptions": false
+    },
+    {
+      "slug": "ukus-armor-hud",
+      "projectId": "wF189hn9",
+      "title": "uku's Armor HUD",
+      "projectType": "mod",
+      "versionId": "URl1E7bP",
+      "versionNumber": "0.14.0+mc26.3-fabric",
+      "versionType": "release",
+      "path": "mods/ukus-armor-hud-fabric-0.14.0+mc26.3.jar",
+      "filename": "ukus-armor-hud-fabric-0.14.0+mc26.3.jar",
+      "url": "https://cdn.modrinth.com/data/wF189hn9/versions/URl1E7bP/ukus-armor-hud-fabric-0.14.0%2Bmc26.3.jar",
+      "fileSize": 58151,
+      "hashes": {
+        "sha1": "6abf9e3aadcd31f8330a249aa2dee8db575025c3",
+        "sha512": "fa7ec8789ed0977f94ab6ea25c00ee9cd7e9542824e5e1817b5ea0a8a5d575923b73611a72b3b3cffe310ac59e50fd9b3961ef6459485c310388716c3b307ffe"
       },
       "env": {
         "client": "required",
@@ -732,6 +939,29 @@
       "hashes": {
         "sha1": "340b41ed9a1b01d7c208957abf4ab071d04d9224",
         "sha512": "0cd4f350a2f3ac89a5aee470e9f1bf66c3673630863f68360efddb40913bca6fe2383fb043807d9f897d537a9f7a179397965833a9076cf76402d9e984753b74"
+      },
+      "env": {
+        "client": "required",
+        "server": "unsupported"
+      },
+      "isDependency": false,
+      "enableInOptions": true
+    },
+    {
+      "slug": "packshq",
+      "projectId": "BZeL572c",
+      "title": "PacksHQ",
+      "projectType": "resourcepack",
+      "versionId": "7eBYdsF8",
+      "versionNumber": "v15",
+      "versionType": "release",
+      "path": "resourcepacks/PacksHQ_v15_16x.zip",
+      "filename": "PacksHQ_v15_16x.zip",
+      "url": "https://cdn.modrinth.com/data/BZeL572c/versions/7eBYdsF8/PacksHQ_v15_16x.zip",
+      "fileSize": 6113728,
+      "hashes": {
+        "sha1": "189191b5966781d9e18d278f3beeb62c0ac833a9",
+        "sha512": "e600c3dde5b5a95bd312ab10511432c420042c545f333ee355392a2ded16389ccc393c15b9298fbd7f834defa3aee87e1a3da61bca2652154037c3c056acd1f4"
       },
       "env": {
         "client": "required",

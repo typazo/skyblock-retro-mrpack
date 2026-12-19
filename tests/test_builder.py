@@ -14,13 +14,42 @@ from skyblock_mrpack.lockfile import LockedFile, Lockfile
 
 
 class TestBuilder(unittest.TestCase):
-    def test_build_options_txt_replaces_existing_resource_packs_line(self) -> None:
-        base = 'resourcePacks:["vanilla"]\nmenuBackgroundBlurriness:0\ndamageTiltStrength:0.0\n'
-        merged = build_options_txt(base, ["vanilla", "programmer_art"], ["PACP_Base_Release.zip"])
-        lines = merged.splitlines()
+    def test_build_options_txt_preserves_existing_custom_resource_packs(self) -> None:
+        base = (
+            'resourcePacks:["vanilla","oneconfig_sounds","programmer_art",'
+            '"file/PACP_Base_Release.zip","file/crashpack32xrevamp_26.3.zip",'
+            '"file/PacksHQ_v15_16x.zip","file/PacksHQ_v13_32x_OG_Overlay_1.21.11.zip"]\n'
+            "menuBackgroundBlurriness:0\n"
+            "damageTiltStrength:0.0\n"
+        )
+        # When all desired entries are already present, options.txt is preserved verbatim
+        unchanged = build_options_txt(
+            base,
+            ["vanilla", "programmer_art"],
+            ["PACP_Base_Release.zip", "PacksHQ_v15_16x.zip"],
+        )
+        self.assertEqual(unchanged, base)
+
+        # When a new enabled pack is added, existing custom entries & order stay intact
+        updated = build_options_txt(
+            base,
+            ["vanilla", "programmer_art"],
+            ["PACP_Base_Release.zip", "NewPack.zip"],
+        )
+        lines = updated.splitlines()
+        rp_list = json.loads(lines[0].split(":", 1)[1])
         self.assertEqual(
-            lines[0],
-            'resourcePacks:["vanilla", "programmer_art", "file/PACP_Base_Release.zip"]',
+            rp_list,
+            [
+                "vanilla",
+                "oneconfig_sounds",
+                "programmer_art",
+                "file/PACP_Base_Release.zip",
+                "file/crashpack32xrevamp_26.3.zip",
+                "file/PacksHQ_v15_16x.zip",
+                "file/PacksHQ_v13_32x_OG_Overlay_1.21.11.zip",
+                "file/NewPack.zip",
+            ],
         )
         self.assertEqual(lines[1], "menuBackgroundBlurriness:0")
         self.assertEqual(lines[2], "damageTiltStrength:0.0")
@@ -92,6 +121,8 @@ class TestBuilder(unittest.TestCase):
             (ov / "options.txt").write_text("menuBackgroundBlurriness:0\n", encoding="utf-8")
             (ov / "config").mkdir()
             (ov / "config" / "example.json").write_text('{"ok": true}\n', encoding="utf-8")
+            (ov / "mods").mkdir()
+            (ov / "mods" / "custom-local-mod.jar").write_bytes(b"PK\x03\x04fakejar")
 
             out = tmp_path / "out.mrpack"
             build_mrpack(cfg, lock, out, version_override="1.2.3", base_dir=tmp_path)
@@ -101,6 +132,7 @@ class TestBuilder(unittest.TestCase):
                 self.assertIn("modrinth.index.json", names)
                 self.assertIn("overrides/options.txt", names)
                 self.assertIn("overrides/config/example.json", names)
+                self.assertIn("overrides/mods/custom-local-mod.jar", names)
 
                 idx = json.loads(zf.read("modrinth.index.json").decode("utf-8"))
                 self.assertEqual(idx["versionId"], "1.2.3")

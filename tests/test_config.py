@@ -14,14 +14,17 @@ class TestConfig(unittest.TestCase):
     def test_load_repo_pack_toml(self) -> None:
         repo_pack = Path(__file__).resolve().parent.parent / "pack.toml"
         cfg = load_pack_config(repo_pack)
-        self.assertEqual(cfg.name, "Retro SkyBlock 1.21.11")
-        self.assertEqual(cfg.game.minecraft, "1.21.11")
+        self.assertEqual(cfg.name, "Retro SkyBlock 26.3")
+        self.assertEqual(cfg.output_filename, "Retro-SkyBlock-26.3.mrpack")
+        self.assertEqual(cfg.game.minecraft, "26.3")
         self.assertEqual(cfg.game.loader, "fabric")
+        self.assertEqual(cfg.game.loader_version, "0.20.1")
         self.assertEqual(cfg.game.loader_dependency_key, "fabric-loader")
-        self.assertEqual(len(cfg.mods), 28)
-        self.assertEqual(len(cfg.resourcepacks), 1)
-        self.assertEqual(cfg.resourcepacks[0].slug, "pacp")
+        self.assertEqual(len(cfg.mods), 40)
+        self.assertEqual(len(cfg.resourcepacks), 2)
+        self.assertEqual([r.slug for r in cfg.resourcepacks], ["pacp", "packshq"])
         self.assertTrue(cfg.resourcepacks[0].enable_in_options)
+        self.assertEqual(cfg.resourcepacks[1].game_versions, ["26.3", "1.21.11"])
 
     def test_load_json_manifest_and_side_overrides(self) -> None:
         raw = {

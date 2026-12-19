@@ -1,11 +1,11 @@
 [pack]
-name = "Retro SkyBlock 1.21.11"
+name = "Retro SkyBlock 26.3"
 version = "1.0.0"
-summary = "Hypixel SkyBlock 1.21.11 Fabric pack recreating a classic 1.8.9 mod folder + retro Programmer Art visuals & client-side old animations."
-output_filename = "Retro-SkyBlock-1.21.11.mrpack"
+summary = "1.8.9 retro-styled Hypixel SkyBlock modpack for Minecraft 26.3 Fabric, matched to your old configs, keybinds, crashpack HUD/menus/title, and PacksHQ v13 OG overlay (100% client-side, Watchdog-safe)"
+output_filename = "Retro-SkyBlock-26.3.mrpack"
 
 [game]
-minecraft = "1.21.11"
+minecraft = "26.3"
 loader = "fabric"
 loader_version = "0.20.1"
 # Channels tried in priority order when picking the newest compatible version
@@ -18,7 +18,7 @@ resolve_dependencies = true
 
 [overrides]
 dir = "overrides"
-# Base entries written to overrides/options.txt `resourcePacks:[...]` before enabled pack resourcepacks
+# Base entries ensured in overrides/options.txt `resourcePacks:[...]` (existing custom entries are preserved)
 base_resource_packs = ["vanilla", "programmer_art"]
 
 # ---------------------------------------------------------------------------
@@ -37,7 +37,15 @@ slug = "modmenu"
 category = "core"
 
 [[mods]]
+slug = "placeholder-api"
+category = "core"
+
+[[mods]]
 slug = "yacl"
+category = "core"
+
+[[mods]]
+slug = "hypixel-mod-api"
 category = "core"
 
 [[mods]]
@@ -49,7 +57,23 @@ slug = "architectury-api"
 category = "core"
 
 [[mods]]
-slug = "hypixel-mod-api"
+slug = "creativecore"
+category = "core"
+
+[[mods]]
+slug = "searchables"
+category = "core"
+
+[[mods]]
+slug = "oneconfig"
+category = "core"
+
+[[mods]]
+slug = "polycompose"
+category = "core"
+
+[[mods]]
+slug = "ukulib"
 category = "core"
 
 # ---------------------------------------------------------------------------
@@ -57,14 +81,6 @@ category = "core"
 # ---------------------------------------------------------------------------
 [[mods]]
 slug = "sodium"
-category = "performance"
-
-[[mods]]
-slug = "sodium-extra"
-category = "performance"
-
-[[mods]]
-slug = "reeses-sodium-options"
 category = "performance"
 
 [[mods]]
@@ -84,7 +100,11 @@ slug = "immediatelyfast"
 category = "performance"
 
 [[mods]]
-slug = "continuity"
+slug = "sodium-extra"
+category = "performance"
+
+[[mods]]
+slug = "reeses-sodium-options"
 category = "performance"
 
 [[mods]]
@@ -95,8 +115,12 @@ category = "performance"
 slug = "gamma-utils"
 category = "performance"
 
+[[mods]]
+slug = "continuity"
+category = "performance"
+
 # ---------------------------------------------------------------------------
-# Core Hypixel SkyBlock Mods
+# Core Hypixel SkyBlock & QoL Mods
 # ---------------------------------------------------------------------------
 [[mods]]
 slug = "skyblocker-liap"
@@ -107,7 +131,31 @@ slug = "skyhanni"
 category = "skyblock"
 
 [[mods]]
-slug = "firmament"
+slug = "catharsis"
+category = "skyblock"
+
+[[mods]]
+slug = "resourcepackcached"
+category = "qol"
+
+[[mods]]
+slug = "forcecloseworldloadingscreen"
+category = "qol"
+
+[[mods]]
+slug = "raised"
+category = "qol"
+
+[[mods]]
+slug = "no-chat-reports"
+category = "qol"
+
+[[mods]]
+slug = "skyblock-enhanced-storage"
+category = "skyblock"
+
+[[mods]]
+slug = "ui-lib"
 category = "skyblock"
 
 [[mods]]
@@ -122,25 +170,20 @@ category = "skyblock"
 # Visuals & Retro 1.8.9 Animations (client-side only)
 # ---------------------------------------------------------------------------
 [[mods]]
-slug = "dulkirmod-fabric"
-category = "retro-visuals"
-client = "required"
-server = "unsupported"
-
-[[mods]]
-slug = "old-walking-animation-reborn"
-category = "retro-visuals"
-client = "required"
-server = "unsupported"
-
-[[mods]]
-slug = "itemphysic-lite"
+slug = "animations"
+notes = "OverflowAnimations (Old Animations)"
 category = "retro-visuals"
 client = "required"
 server = "unsupported"
 
 [[mods]]
 slug = "block-outline-customizer"
+category = "retro-visuals"
+client = "required"
+server = "unsupported"
+
+[[mods]]
+slug = "itemphysic-lite"
 category = "retro-visuals"
 client = "required"
 server = "unsupported"
@@ -157,10 +200,22 @@ category = "retro-visuals"
 client = "required"
 server = "unsupported"
 
+[[mods]]
+slug = "ukus-armor-hud"
+category = "retro-visuals"
+client = "required"
+server = "unsupported"
+
 # ---------------------------------------------------------------------------
 # Resource Packs
 # ---------------------------------------------------------------------------
 [[resourcepacks]]
 slug = "pacp"
 notes = "Programmer Art Continuation Project"
+enable_in_options = true
+
+[[resourcepacks]]
+slug = "packshq"
+notes = "PacksHQ 16x SkyBlock textures (falls back to 1.21.11 until tagged 26.3 on Modrinth)"
+game_versions = ["26.3", "1.21.11"]
 enable_in_options = true

@@ -82,15 +82,26 @@ def resolve_pack(config: PackConfig, client: ModrinthClient) -> Lockfile:
             continue
 
         is_resourcepack = proj_type == "resourcepack" or expected_type == "resourcepack"
+        if is_dep and not is_resourcepack:
+            proj_loaders = proj.get("loaders")
+            if (
+                isinstance(proj_loaders, list)
+                and proj_loaders
+                and config.game.loader not in proj_loaders
+            ):
+                # Skip loader-specific dependencies from universal jars (e.g. Kotlin for Forge on Fabric)
+                continue
+
         loaders = None if is_resourcepack else [config.game.loader]
+        target_gvs = entry.game_versions if (entry and entry.game_versions) else [config.game.minecraft]
         versions = client.get_project_versions(
             pid,
-            game_versions=[config.game.minecraft],
+            game_versions=target_gvs,
             loaders=loaders,
         )
         if not versions:
             raise ResolutionError(
-                f"No compatible {config.game.minecraft}"
+                f"No compatible {', '.join(target_gvs)}"
                 f"{'' if is_resourcepack else f' ({config.game.loader})'} "
                 f"version found for {slug!r} ({pid})"
             )

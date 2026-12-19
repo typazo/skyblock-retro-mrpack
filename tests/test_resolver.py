@@ -238,6 +238,96 @@ class TestResolver(unittest.TestCase):
         self.assertFalse(by_mc["26.2"]["allSupported"])
         self.assertEqual(by_mc["26.2"]["missing"], ["mod-b"])
 
+    def test_entry_game_versions_fallback(self) -> None:
+        projects = {
+            "packshq": {
+                "id": "PID_PHQ",
+                "slug": "packshq",
+                "title": "PacksHQ",
+                "project_type": "resourcepack",
+            }
+        }
+        versions = {
+            "PID_PHQ": [
+                {
+                    "id": "V15",
+                    "version_number": "v15",
+                    "version_type": "release",
+                    "game_versions": ["1.21.11"],
+                    "loaders": ["minecraft"],
+                    "dependencies": [],
+                    "files": [
+                        {
+                            "primary": True,
+                            "filename": "PacksHQ_v15_16x.zip",
+                            "url": "https://cdn.modrinth.com/data/PID_PHQ/versions/V15/PacksHQ_v15_16x.zip",
+                            "size": 6113728,
+                            "hashes": {"sha1": SHA1_A, "sha512": SHA512_A},
+                        }
+                    ],
+                }
+            ]
+        }
+        cfg = parse_pack_dict(
+            {
+                "pack": {"name": "Demo", "version": "1.0.0"},
+                "game": {"minecraft": "26.3", "loader": "fabric", "loader_version": "0.20.1"},
+                "resourcepacks": [{"slug": "packshq", "game_versions": ["26.3", "1.21.11"]}],
+            }
+        )
+        lock = resolve_pack(cfg, _make_mock_client(projects, versions))
+        self.assertEqual(len(lock.files), 1)
+        self.assertEqual(lock.files[0].filename, "PacksHQ_v15_16x.zip")
+
+    def test_skips_other_loader_transitive_dependency_from_universal_jar(self) -> None:
+        projects = {
+            "zoomify": {
+                "id": "PID_Z",
+                "slug": "zoomify",
+                "title": "Zoomify",
+                "project_type": "mod",
+                "loaders": ["fabric", "neoforge"],
+            },
+            "PID_KFF": {
+                "id": "PID_KFF",
+                "slug": "kotlin-for-forge",
+                "title": "Kotlin for Forge",
+                "project_type": "mod",
+                "loaders": ["forge", "neoforge"],
+            },
+        }
+        versions = {
+            "PID_Z": [
+                {
+                    "id": "VZ1",
+                    "version_number": "2.17.1",
+                    "version_type": "release",
+                    "game_versions": ["26.3"],
+                    "loaders": ["fabric", "neoforge"],
+                    "dependencies": [{"project_id": "PID_KFF", "dependency_type": "required"}],
+                    "files": [
+                        {
+                            "primary": True,
+                            "filename": "zoomify-2.17.1-universal.jar",
+                            "url": "https://cdn.modrinth.com/data/PID_Z/versions/VZ1/zoomify-2.17.1-universal.jar",
+                            "size": 1000,
+                            "hashes": {"sha1": SHA1_A, "sha512": SHA512_A},
+                        }
+                    ],
+                }
+            ],
+            "PID_KFF": [],
+        }
+        cfg = parse_pack_dict(
+            {
+                "pack": {"name": "Demo", "version": "1.0.0"},
+                "game": {"minecraft": "26.3", "loader": "fabric", "loader_version": "0.20.1"},
+                "mods": ["zoomify"],
+            }
+        )
+        lock = resolve_pack(cfg, _make_mock_client(projects, versions))
+        self.assertEqual([f.slug for f in lock.files], ["zoomify"])
+
 
 if __name__ == "__main__":
     unittest.main()

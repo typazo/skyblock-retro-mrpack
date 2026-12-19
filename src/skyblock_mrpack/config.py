@@ -33,6 +33,7 @@ class ProjectEntry:
     server: str = "unsupported"
     optional: bool = False
     pin: str | None = None
+    game_versions: list[str] | None = None
     category: str = ""
     notes: str = ""
     enable_in_options: bool = False
@@ -136,6 +137,19 @@ def _parse_entries(
         if pin is not None and (not isinstance(pin, str) or not pin.strip()):
             raise ConfigError(f"{slug}.pin must be a non-empty string if provided")
 
+        raw_gvs = item.get("game_versions")
+        game_versions: list[str] | None = None
+        if raw_gvs is not None:
+            if (
+                not isinstance(raw_gvs, list)
+                or not raw_gvs
+                or not all(isinstance(v, str) and v.strip() for v in raw_gvs)
+            ):
+                raise ConfigError(
+                    f"{slug}.game_versions must be a non-empty list of strings if provided"
+                )
+            game_versions = [v.strip() for v in raw_gvs]
+
         entries.append(
             ProjectEntry(
                 slug=slug,
@@ -144,6 +158,7 @@ def _parse_entries(
                 server=server,
                 optional=optional,
                 pin=pin.strip() if isinstance(pin, str) else None,
+                game_versions=game_versions,
                 category=str(item.get("category", "")),
                 notes=str(item.get("notes", "")),
                 enable_in_options=bool(item.get("enable_in_options", False)),

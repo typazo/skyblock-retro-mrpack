@@ -1,0 +1,8 @@
+{
+  "extra_settings": {
+    "show_fps": true,
+    "show_f_p_s_extended": false,
+    "show_coords": false,
+    "overlay_corner": "TOP_LEFT"
+  }
+}
