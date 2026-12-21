@@ -492,16 +492,16 @@
       "projectId": "4Hfmgaef",
       "title": "OverflowAnimations (Old Animations)",
       "projectType": "mod",
-      "versionId": "9Ao3PMG5",
-      "versionNumber": "5.1.13",
+      "versionId": "RvqYKyQY",
+      "versionNumber": "5.1.15",
       "versionType": "release",
-      "path": "mods/overflowanimations-5.1.13+26.3-fabric.jar",
-      "filename": "overflowanimations-5.1.13+26.3-fabric.jar",
-      "url": "https://cdn.modrinth.com/data/4Hfmgaef/versions/9Ao3PMG5/overflowanimations-5.1.13%2B26.3-fabric.jar",
-      "fileSize": 1308409,
+      "path": "mods/overflowanimations-5.1.15+26.3-fabric.jar",
+      "filename": "overflowanimations-5.1.15+26.3-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/4Hfmgaef/versions/RvqYKyQY/overflowanimations-5.1.15%2B26.3-fabric.jar",
+      "fileSize": 1293155,
       "hashes": {
-        "sha1": "4639c6646d13156f027d71d2335d51ad763c4f7a",
-        "sha512": "029f4af864a42b952ba4d9cce9db688ae29f18485f2310f183bcc32e257db6334b7eec1746facf148f86538e772119a5a3206569b8066cd2628bacfc9bd63977"
+        "sha1": "1c95eeb2be6f7c4f19f9d3d7f606f5ea3f1f11ec",
+        "sha512": "648b926a11f468f4c40455b27167efeb60bcdb728d6c9b47ed47cd56b01eb4ad22572fcff541063bee6f0abf93b9aa740bb5d444d30329cb70bdbcbf4c0fda62"
       },
       "env": {
         "client": "required",
@@ -515,16 +515,16 @@
       "projectId": "eHe8QhtD",
       "title": "PolyCompose",
       "projectType": "mod",
-      "versionId": "d102YAHU",
-      "versionNumber": "v3.2.1",
+      "versionId": "zn5qkpFQ",
+      "versionNumber": "v3.2.2",
       "versionType": "release",
-      "path": "mods/polycompose-26.3-fabric-3.2.1.jar",
-      "filename": "polycompose-26.3-fabric-3.2.1.jar",
-      "url": "https://cdn.modrinth.com/data/eHe8QhtD/versions/d102YAHU/polycompose-26.3-fabric-3.2.1.jar",
-      "fileSize": 15966900,
+      "path": "mods/polycompose-26.3-fabric-3.2.2.jar",
+      "filename": "polycompose-26.3-fabric-3.2.2.jar",
+      "url": "https://cdn.modrinth.com/data/eHe8QhtD/versions/zn5qkpFQ/polycompose-26.3-fabric-3.2.2.jar",
+      "fileSize": 15966719,
       "hashes": {
-        "sha1": "8d23066ede963f3fb29e3d17c5f2caa3db9f457d",
-        "sha512": "9abbb245c07f854589ad26d3a1d0dea39d56e6d14574030ce39e1c985372fec59fbb77e4ec19009c6cc4b5d3dce91f2ce9a22204d0810e9617ef9abc4f2d898b"
+        "sha1": "308ee5b0028b0255f70df7c8fda3af97391c948b",
+        "sha512": "b94d38358eef2af9575a05de4e9a745aaf246cd5ce28f54e95bc3e77f4575b12d124f0e0bf858521b1f14cf6dc4cf8e09278e07e0940f406dc51b0aec4fba058"
       },
       "env": {
         "client": "required",
@@ -653,16 +653,16 @@
       "projectId": "ICyROmSc",
       "title": "Skyblock Enhanced Storage",
       "projectType": "mod",
-      "versionId": "m0oSZTAi",
-      "versionNumber": "v2.1.0-mc26.3",
+      "versionId": "4E3C7L2l",
+      "versionNumber": "v2.1.1-mc26.3",
       "versionType": "release",
-      "path": "mods/enhanced_storage-2.1.0+26.3.jar",
-      "filename": "enhanced_storage-2.1.0+26.3.jar",
-      "url": "https://cdn.modrinth.com/data/ICyROmSc/versions/m0oSZTAi/enhanced_storage-2.1.0%2B26.3.jar",
-      "fileSize": 678475,
+      "path": "mods/enhanced_storage-2.1.1+26.3.jar",
+      "filename": "enhanced_storage-2.1.1+26.3.jar",
+      "url": "https://cdn.modrinth.com/data/ICyROmSc/versions/4E3C7L2l/enhanced_storage-2.1.1%2B26.3.jar",
+      "fileSize": 678498,
       "hashes": {
-        "sha1": "c44b3053af44147c734b1816f14ffaa5b1c477b3",
-        "sha512": "2f9e9e5ef62aa0ed1795564b5d6772c3cf3c460d7eb25939531ad3be80f7e3a89a70c06dfbfd5156512f649aae0ccab6613af4e176a1c8fff236c5c486d903a7"
+        "sha1": "efe49ae77fbfe68c889a4d58dafbc88145f362c3",
+        "sha512": "d0322a78de0cb8a51a658f85546bb2473d6fd4ca0a5e3ab9b1b3cc46591a20e0d5520aa4dfce3ecb373b35323fbfb852aff65a2ed1dec5637eb4d35644653f69"
       },
       "env": {
         "client": "required",
